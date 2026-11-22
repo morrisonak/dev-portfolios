@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-21T14:11:16.587Z",
-    "total": 2127,
-    "successful": 1816,
+    "scrapedAt": "2026-11-22T14:00:44.340Z",
+    "total": 2128,
+    "successful": 1817,
     "failed": 311,
-    "withEmail": 914,
-    "withGithub": 1230,
-    "withStack": 1507,
-    "withLinkedin": 1122,
-    "withTwitter": 489
+    "withEmail": 915,
+    "withGithub": 1231,
+    "withStack": 1508,
+    "withLinkedin": 1123,
+    "withTwitter": 490
   },
   "portfolios": [
     {
@@ -45497,6 +45497,38 @@
       "experience": null,
       "title": "Pavan Vasita — Web Developer &amp; WordPress Developer in Udaipur",
       "location": "Udaipur, Rajasthan",
+      "status": "ok"
+    },
+    {
+      "name": "Efuwape Ayomide Oreoluwa",
+      "url": "https://eaoreoluwa.netlify.app/",
+      "listedTitle": "Full Stack Developer | Software Engineer",
+      "emails": [
+        "efuwapeayomide51@gmail.com"
+      ],
+      "github": [
+        "https://github.com/mide2020-16"
+      ],
+      "linkedin": "https://linkedin.com/in/efuwapeayomide",
+      "twitter": "https://x.com/westfiree",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Django",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind",
+        "React Native",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Efuwape Ayomide Oreoluwa | Software Engineer",
+      "location": "ALX Africa",
       "status": "ok"
     }
   ]
