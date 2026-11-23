@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-22T14:00:44.340Z",
-    "total": 2128,
-    "successful": 1817,
+    "scrapedAt": "2026-11-23T05:43:29.573Z",
+    "total": 2124,
+    "successful": 1813,
     "failed": 311,
-    "withEmail": 915,
-    "withGithub": 1231,
-    "withStack": 1508,
-    "withLinkedin": 1123,
-    "withTwitter": 490
+    "withEmail": 912,
+    "withGithub": 1227,
+    "withStack": 1504,
+    "withLinkedin": 1119,
+    "withTwitter": 488
   },
   "portfolios": [
     {
@@ -13877,28 +13877,6 @@
       "experience": null,
       "title": "Kamil Mazurek - Software Engineer",
       "location": "colleagues",
-      "status": "ok"
-    },
-    {
-      "name": "Kamran Mushtaq",
-      "url": "https://kamipresents.com",
-      "listedTitle": "Full Stack Developer",
-      "emails": [],
-      "github": [
-        "https://github.com/kaamipresents"
-      ],
-      "linkedin": "https://linkedin.com/in/kaamipresents",
-      "twitter": null,
-      "stack": [
-        "React",
-        "TypeScript",
-        "Go",
-        "AWS",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Kamran Mushtaq - Full Stack Developer",
-      "location": null,
       "status": "ok"
     },
     {
@@ -27824,32 +27802,6 @@
       "status": "ok"
     },
     {
-      "name": "Amit Kumar Raj",
-      "url": "https://amitkumarraj.vercel.app",
-      "listedTitle": "Full Stack Developer | MERN",
-      "emails": [
-        "rajamitstm@gmail.com"
-      ],
-      "github": [
-        "https://github.com/amitrajstm"
-      ],
-      "linkedin": "https://www.linkedin.com/in/amitkumarraj-stm",
-      "twitter": "https://x.com/Amit_Raj_Stm",
-      "stack": [
-        "React",
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "MySQL",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Amit kumar Raj- Full Stack Web Developer",
-      "location": "Sitamarhi, Bihar",
-      "status": "ok"
-    },
-    {
       "name": "Aayush",
       "url": "https://ayushcmd.me",
       "listedTitle": "Full Stack Developer | Problem Solver | AI & ML | React & Node.js Developer",
@@ -32037,37 +31989,6 @@
       "error": "HTTP 403"
     },
     {
-      "name": "Sunil Band",
-      "url": "https://www.sunilband.com",
-      "listedTitle": "Frontend Engineer",
-      "emails": [
-        "sunilbandwork@gmail.com"
-      ],
-      "github": [
-        "https://github.com/sunilband"
-      ],
-      "linkedin": "https://linkedin.com/in/sunil-band",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "Docker",
-        "MongoDB",
-        "Redis",
-        "Firebase",
-        "Tailwind",
-        "Figma"
-      ],
-      "experience": null,
-      "title": "Sunil Band | Software Developer",
-      "location": "what exists today",
-      "status": "ok"
-    },
-    {
       "name": "Aitezaz Sikandar",
       "url": "https://aitezazdev.vercel.app",
       "listedTitle": "Full Stack Developer",
@@ -34506,34 +34427,6 @@
       "experience": null,
       "title": "Harsh Prajapati — AI Engineer · LLM & RAG Systems",
       "location": "scratch",
-      "status": "ok"
-    },
-    {
-      "name": "Loren Kamau",
-      "url": "https://lorenkamau.com",
-      "listedTitle": "Founder of Aptifolio",
-      "emails": [
-        "ndunguloren96@gmail.com"
-      ],
-      "github": [
-        "https://github.com/ndunguloren96"
-      ],
-      "linkedin": "https://www.linkedin.com/in/lorenkamau",
-      "twitter": "https://x.com/loren_kamau",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Go",
-        "Django",
-        "AWS",
-        "Azure",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Loren Kamau | Backend Developer",
-      "location": null,
       "status": "ok"
     },
     {
@@ -45071,47 +44964,6 @@
       "status": "ok"
     },
     {
-      "name": "Harsh Tiwari",
-      "url": "https://portfolio-geld-zuersts-projects.vercel.app/",
-      "listedTitle": "Full Stack Developer | AI Enthusiast",
-      "emails": [
-        "harsh.tiwari7112@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Geld-zuerst"
-      ],
-      "linkedin": "https://www.linkedin.com/in/harshkumartiwari7112",
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        "Python",
-        "Django"
-      ],
-      "experience": null,
-      "title": "Harsh Tiwari — Builder &amp; Learner",
-      "location": "the ground up",
-      "status": "ok"
-    },
-    {
-      "name": "Oleg Vishnevsky",
-      "url": "https://lovelyfriendly.com/",
-      "listedTitle": "Design Director | Design Engineer",
-      "emails": [
-        "vvvvishnevsky@gmail.com"
-      ],
-      "github": [],
-      "linkedin": "https://www.linkedin.com/in/olegvishnevsky",
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        ".NET"
-      ],
-      "experience": null,
-      "title": "Oleg Vishnevsky — AI-driven Engineer, Digital Lead, Expert in Visual &amp; UX, Design Director",
-      "location": "the visual side",
-      "status": "ok"
-    },
-    {
       "name": "Vishwa Gaurav Shukla",
       "url": "https://vishwagauravshukla.vercel.app",
       "listedTitle": "Full Stack Software Engineer | AI Driven Full Stack Software Engineer",
@@ -45367,8 +45219,39 @@
       "status": "ok"
     },
     {
+      "name": "Pavan Vasita",
+      "url": "https://pavan-web-portfolio.vercel.app",
+      "listedTitle": "Web Developer | WordPress Developer",
+      "emails": [
+        "pvnasita04@gmail.com"
+      ],
+      "github": [
+        "https://github.com/pavantech48"
+      ],
+      "linkedin": "https://www.linkedin.com/in/pavan-kumar-vasita",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "PHP",
+        "Node.js",
+        "Express",
+        "Laravel",
+        "MongoDB",
+        "MySQL",
+        "Tailwind",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Pavan Vasita — Web Developer &amp; WordPress Developer in Udaipur",
+      "location": "Udaipur, Rajasthan",
+      "status": "ok"
+    },
+    {
       "name": "Abhishek Dhiman",
-      "url": "https://codedhiman.pages.dev/",
+      "url": "https://codedhiman.pages.dev",
       "listedTitle": "Backend and AI Engineer",
       "emails": [
         "abhishek.v.dhiman@gmail.com"
@@ -45392,33 +45275,8 @@
       "status": "ok"
     },
     {
-      "name": "Rachit Mangawa",
-      "url": "https://rachit-mangawa.github.io/",
-      "listedTitle": "Software Engineer | Systems & AI",
-      "emails": [
-        "rachit.mangawa.work@gmail.com"
-      ],
-      "github": [
-        "https://github.com/rachit-mangawa",
-        "https://github.com/tensorflow"
-      ],
-      "linkedin": "https://www.linkedin.com/in/rachit-mangawa",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Docker"
-      ],
-      "experience": null,
-      "title": "Rachit Mangawa | Software Engineer · Systems &amp; AI Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Ali Haider",
-      "url": "https://alihaiderdev.netlify.app/",
+      "url": "https://alihaiderdev.netlify.app",
       "listedTitle": "Senior Full Stack Developer | WordPress, WooCommerce, React, Next.js",
       "emails": [
         "ah712200@gmail.com"
@@ -45452,7 +45310,7 @@
     },
     {
       "name": "Armandeep Singh",
-      "url": "https://ummmmarmaaan.github.io/",
+      "url": "https://ummmmarmaaan.github.io",
       "listedTitle": "Full Stack Developer | React, Next.js & TypeScript",
       "emails": [],
       "github": [],
@@ -45469,39 +45327,8 @@
       "status": "ok"
     },
     {
-      "name": "Pavan Vasita",
-      "url": "https://pavan-web-portfolio.vercel.app",
-      "listedTitle": "Web Developer | WordPress Developer",
-      "emails": [
-        "pvnasita04@gmail.com"
-      ],
-      "github": [
-        "https://github.com/pavantech48"
-      ],
-      "linkedin": "https://www.linkedin.com/in/pavan-kumar-vasita",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "PHP",
-        "Node.js",
-        "Express",
-        "Laravel",
-        "MongoDB",
-        "MySQL",
-        "Tailwind",
-        "WordPress"
-      ],
-      "experience": null,
-      "title": "Pavan Vasita — Web Developer &amp; WordPress Developer in Udaipur",
-      "location": "Udaipur, Rajasthan",
-      "status": "ok"
-    },
-    {
       "name": "Efuwape Ayomide Oreoluwa",
-      "url": "https://eaoreoluwa.netlify.app/",
+      "url": "https://eaoreoluwa.netlify.app",
       "listedTitle": "Full Stack Developer | Software Engineer",
       "emails": [
         "efuwapeayomide51@gmail.com"
@@ -45529,6 +45356,72 @@
       "experience": null,
       "title": "Efuwape Ayomide Oreoluwa | Software Engineer",
       "location": "ALX Africa",
+      "status": "ok"
+    },
+    {
+      "name": "Harsh Tiwari",
+      "url": "https://portfolio-geld-zuersts-projects.vercel.app",
+      "listedTitle": "Full Stack Developer | AI Enthusiast",
+      "emails": [
+        "harsh.tiwari7112@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Geld-zuerst"
+      ],
+      "linkedin": "https://www.linkedin.com/in/harshkumartiwari7112",
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Python",
+        "Django"
+      ],
+      "experience": null,
+      "title": "Harsh Tiwari — Builder &amp; Learner",
+      "location": "the ground up",
+      "status": "ok"
+    },
+    {
+      "name": "Oleg Vishnevsky",
+      "url": "https://lovelyfriendly.com",
+      "listedTitle": "Design Director | Design Engineer",
+      "emails": [
+        "vvvvishnevsky@gmail.com"
+      ],
+      "github": [],
+      "linkedin": "https://www.linkedin.com/in/olegvishnevsky",
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Oleg Vishnevsky — AI-driven Engineer, Digital Lead, Expert in Visual &amp; UX, Design Director",
+      "location": "the visual side",
+      "status": "ok"
+    },
+    {
+      "name": "Rachit Mangawa",
+      "url": "https://rachit-mangawa.github.io",
+      "listedTitle": "Software Engineer | Systems & AI",
+      "emails": [
+        "rachit.mangawa.work@gmail.com"
+      ],
+      "github": [
+        "https://github.com/rachit-mangawa",
+        "https://github.com/tensorflow"
+      ],
+      "linkedin": "https://www.linkedin.com/in/rachit-mangawa",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Docker"
+      ],
+      "experience": null,
+      "title": "Rachit Mangawa | Software Engineer · Systems &amp; AI Portfolio",
+      "location": null,
       "status": "ok"
     }
   ]
