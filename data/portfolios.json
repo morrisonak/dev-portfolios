@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-23T05:43:29.573Z",
-    "total": 2124,
-    "successful": 1813,
+    "scrapedAt": "2026-11-24T16:56:51.178Z",
+    "total": 2128,
+    "successful": 1817,
     "failed": 311,
-    "withEmail": 912,
-    "withGithub": 1227,
-    "withStack": 1504,
-    "withLinkedin": 1119,
-    "withTwitter": 488
+    "withEmail": 913,
+    "withGithub": 1230,
+    "withStack": 1507,
+    "withLinkedin": 1122,
+    "withTwitter": 491
   },
   "portfolios": [
     {
@@ -45422,6 +45422,107 @@
       "experience": null,
       "title": "Rachit Mangawa | Software Engineer · Systems &amp; AI Portfolio",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Alan Babychan",
+      "url": "https://www.alanbabychan.online",
+      "listedTitle": "Software Development Engineer",
+      "emails": [],
+      "github": [
+        "https://github.com/alanbabychan"
+      ],
+      "linkedin": "https://www.linkedin.com/in/alanbabychan",
+      "twitter": "https://x.com/alan_babychan",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Tailwind",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Alan Babychan | Software Engineer &amp; Web Developer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Andrews Mintah",
+      "url": "https://codemintah.dev",
+      "listedTitle": "Software Developer | CEO of AmpedDevs",
+      "emails": [],
+      "github": [
+        "https://github.com/Mintahandrews",
+        "https://github.com/codemintah",
+        "https://github.com/mintahandrews"
+      ],
+      "linkedin": "https://www.linkedin.com/in/mintah-andrews",
+      "twitter": "https://twitter.com/codemintah",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Node.js",
+        "Django"
+      ],
+      "experience": null,
+      "title": "Andrews Mintah (codemintah) · Software Developer &amp; CEO",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Ashrit Anshuman",
+      "url": "https://ashritanshuman.cv",
+      "listedTitle": "Full Stack Developer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "ashritanshuman.cv",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Md Moniruzzaman Tonoy",
+      "url": "https://md-moniruzzaman-tonoy.web.app",
+      "listedTitle": "Full Stack Developer",
+      "emails": [
+        "moniruzzaman2428@gmail.com"
+      ],
+      "github": [
+        "https://github.com/nur922184"
+      ],
+      "linkedin": "https://www.linkedin.com/in/md-moniruzzaman-tonoy-7bb52b285",
+      "twitter": "https://x.com/moniruzzaman_24",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Firebase",
+        "Tailwind",
+        "GraphQL",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "MT — Md Moniruzzaman Tonoy | Full Stack Developer",
+      "location": "Bangladesh specializing in React, Next",
       "status": "ok"
     }
   ]
