@@ -1,12 +1,12 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-24T16:56:51.178Z",
-    "total": 2128,
-    "successful": 1817,
+    "scrapedAt": "2026-11-25T16:46:16.355Z",
+    "total": 2129,
+    "successful": 1818,
     "failed": 311,
-    "withEmail": 913,
-    "withGithub": 1230,
-    "withStack": 1507,
+    "withEmail": 914,
+    "withGithub": 1231,
+    "withStack": 1508,
     "withLinkedin": 1122,
     "withTwitter": 491
   },
@@ -45523,6 +45523,28 @@
       "experience": null,
       "title": "MT — Md Moniruzzaman Tonoy | Full Stack Developer",
       "location": "Bangladesh specializing in React, Next",
+      "status": "ok"
+    },
+    {
+      "name": "Arnav Seth",
+      "url": "https://arnavseth12.github.io/Mywebsite/",
+      "listedTitle": "Student Developer | Software, Engineering & Astronomy",
+      "emails": [
+        "arnavseth26@gmail.com"
+      ],
+      "github": [
+        "https://github.com/arnavseth12"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "JavaScript",
+        "Python"
+      ],
+      "experience": null,
+      "title": "Arnav Seth",
+      "location": null,
       "status": "ok"
     }
   ]
