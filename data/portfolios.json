@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-25T16:46:16.355Z",
-    "total": 2129,
-    "successful": 1818,
+    "scrapedAt": "2026-11-26T16:21:32.622Z",
+    "total": 2131,
+    "successful": 1820,
     "failed": 311,
-    "withEmail": 914,
-    "withGithub": 1231,
-    "withStack": 1508,
-    "withLinkedin": 1122,
+    "withEmail": 915,
+    "withGithub": 1232,
+    "withStack": 1509,
+    "withLinkedin": 1123,
     "withTwitter": 491
   },
   "portfolios": [
@@ -45545,6 +45545,43 @@
       "experience": null,
       "title": "Arnav Seth",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Madhav Kathuria",
+      "url": "https://madhavkathuria.xyz",
+      "listedTitle": "Front-End Developer | React, Next.js & Tailwind CSS",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Madhav | Portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Shahid Hussain",
+      "url": "https://shahidhussain.dev",
+      "listedTitle": "Senior Mobile & Web Engineer | SwiftUI, Flutter, React, Next.js",
+      "emails": [
+        "shahidhussain0212@gmail.com"
+      ],
+      "github": [
+        "https://github.com/shahid0"
+      ],
+      "linkedin": "https://www.linkedin.com/in/shahid0",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Flutter",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Shahid Hussain: senior mobile &amp; web engineer, fixed-price app packages",
+      "location": "your designs and released",
       "status": "ok"
     }
   ]
