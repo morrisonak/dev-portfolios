@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-26T16:21:32.622Z",
-    "total": 2131,
-    "successful": 1820,
+    "scrapedAt": "2026-11-27T16:06:56.408Z",
+    "total": 2133,
+    "successful": 1822,
     "failed": 311,
-    "withEmail": 915,
-    "withGithub": 1232,
-    "withStack": 1509,
-    "withLinkedin": 1123,
-    "withTwitter": 491
+    "withEmail": 916,
+    "withGithub": 1234,
+    "withStack": 1511,
+    "withLinkedin": 1125,
+    "withTwitter": 492
   },
   "portfolios": [
     {
@@ -45582,6 +45582,61 @@
       "experience": null,
       "title": "Shahid Hussain: senior mobile &amp; web engineer, fixed-price app packages",
       "location": "your designs and released",
+      "status": "ok"
+    },
+    {
+      "name": "Ayush Agarwal",
+      "url": "https://ayuuu-portfol-io.vercel.app/",
+      "listedTitle": "CS Undergrad | AI Engineer",
+      "emails": [
+        "agarwalayush190505@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Ayushagarwal-05"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ayush-agarwal-39303728b",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Java",
+        "Node.js",
+        "Express",
+        "Flask",
+        "MongoDB",
+        "MySQL",
+        "Firebase"
+      ],
+      "experience": null,
+      "title": "Ayush Agarwal — AI &amp; Full-Stack Developer",
+      "location": "pipeline to production",
+      "status": "ok"
+    },
+    {
+      "name": "Eduardo Calvo López",
+      "url": "https://educalvolopez.com",
+      "listedTitle": "AI Design Engineer | UI Engineering, Design Systems",
+      "emails": [],
+      "github": [
+        "https://github.com/educlopez"
+      ],
+      "linkedin": "https://www.linkedin.com/in/educlopez",
+      "twitter": "https://x.com/educalvolpz",
+      "stack": [
+        "React",
+        "Next.js",
+        "JavaScript",
+        "Go",
+        "Rails",
+        "Tailwind",
+        ".NET",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Eduardo Calvo López | AI design engineer",
+      "location": "now on I write them for someone who is searching for it",
       "status": "ok"
     }
   ]
