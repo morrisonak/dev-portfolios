@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-27T16:06:56.408Z",
-    "total": 2133,
-    "successful": 1822,
+    "scrapedAt": "2026-11-28T15:00:43.947Z",
+    "total": 2134,
+    "successful": 1823,
     "failed": 311,
-    "withEmail": 916,
-    "withGithub": 1234,
-    "withStack": 1511,
-    "withLinkedin": 1125,
+    "withEmail": 917,
+    "withGithub": 1235,
+    "withStack": 1512,
+    "withLinkedin": 1126,
     "withTwitter": 492
   },
   "portfolios": [
@@ -45637,6 +45637,31 @@
       "experience": null,
       "title": "Eduardo Calvo López | AI design engineer",
       "location": "now on I write them for someone who is searching for it",
+      "status": "ok"
+    },
+    {
+      "name": "Nirmal Kharal",
+      "url": "https://nirmalkharal.dev/",
+      "listedTitle": "Full Stack Developer",
+      "emails": [
+        "nirmalkharal40@gmail.com"
+      ],
+      "github": [
+        "https://github.com/kharalnirmal"
+      ],
+      "linkedin": "https://www.linkedin.com/in/kharalnirmal",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Nirmal Kharal | Full-Stack Developer in Lumbini, Nepal",
+      "location": null,
       "status": "ok"
     }
   ]
