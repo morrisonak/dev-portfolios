@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-28T15:00:43.947Z",
-    "total": 2134,
-    "successful": 1823,
+    "scrapedAt": "2026-11-29T15:01:18.765Z",
+    "total": 2137,
+    "successful": 1826,
     "failed": 311,
-    "withEmail": 917,
-    "withGithub": 1235,
-    "withStack": 1512,
-    "withLinkedin": 1126,
-    "withTwitter": 492
+    "withEmail": 919,
+    "withGithub": 1237,
+    "withStack": 1514,
+    "withLinkedin": 1127,
+    "withTwitter": 493
   },
   "portfolios": [
     {
@@ -45661,6 +45661,90 @@
       ],
       "experience": null,
       "title": "Nirmal Kharal | Full-Stack Developer in Lumbini, Nepal",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Aditya Verma",
+      "url": "https://aditya-verma.me",
+      "listedTitle": "Young, Low-Level Systems Engineer / Rust Developer",
+      "emails": [
+        "contact@aditya-verma.me"
+      ],
+      "github": [
+        "https://github.com/youngcoder45",
+        "https://github.com/TheCodeVerseHub"
+      ],
+      "linkedin": "https://www.linkedin.com/in/youngcoder45",
+      "twitter": "https://x.com/youngcoder45",
+      "stack": [
+        "React",
+        "Next.js",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Node.js",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Aditya Verma | Systems &amp; Backend Developer, Rust, C &amp; Python",
+      "location": "Mumbai",
+      "status": "ok"
+    },
+    {
+      "name": "Ankit Parekh",
+      "url": "https://ankit-parekh.org",
+      "listedTitle": "Frontend Architect | Principal Forward Deployed Engineer | Enterprise AI",
+      "emails": [
+        "ankit77parekh@gmail.com"
+      ],
+      "github": [
+        "https://github.com/AnkitParekh007"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Angular",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Node.js",
+        "Flask",
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "PostgreSQL",
+        "MongoDB",
+        "Firebase",
+        "GraphQL",
+        ".NET",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Ankit Parekh | Frontend Architect &amp; Forward Deployed Engineer",
+      "location": "Ops Universe globals",
+      "status": "ok"
+    },
+    {
+      "name": "SN0VV",
+      "url": "https://www.sn0vv.top/",
+      "listedTitle": "Developer | Three.js and interactive 3D",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "SN0VV CITY — 把想法，建成一座城",
       "location": null,
       "status": "ok"
     }
