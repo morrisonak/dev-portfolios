@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-29T15:01:18.765Z",
-    "total": 2137,
-    "successful": 1826,
-    "failed": 311,
-    "withEmail": 919,
-    "withGithub": 1237,
-    "withStack": 1514,
-    "withLinkedin": 1127,
-    "withTwitter": 493
+    "scrapedAt": "2026-11-29T23:40:44.315Z",
+    "total": 2127,
+    "successful": 1819,
+    "failed": 308,
+    "withEmail": 914,
+    "withGithub": 1231,
+    "withStack": 1507,
+    "withLinkedin": 1122,
+    "withTwitter": 491
   },
   "portfolios": [
     {
@@ -1208,46 +1208,6 @@
       "experience": null,
       "title": "Abraham Bankole",
       "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Abu Suhaib",
-      "url": "https://ceo.pronexus.in",
-      "listedTitle": "Leading Startup Founder",
-      "emails": [
-        "john@doe.com",
-        "suhaibking310@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Suhaib3100"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "Vue",
-        "Next.js",
-        "Astro",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Go",
-        "Java",
-        "Ruby",
-        "Swift",
-        "Node.js",
-        "Express",
-        "Azure",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "MySQL",
-        "GraphQL",
-        "React Native"
-      ],
-      "experience": null,
-      "title": "Suhaib SZ",
-      "location": "just a single image",
       "status": "ok"
     },
     {
@@ -3110,13 +3070,6 @@
       "name": "Andrew Woods",
       "url": "https://andrewwoods.net",
       "listedTitle": "",
-      "status": "error",
-      "error": "This operation was aborted"
-    },
-    {
-      "name": "Andrii Ponomarienko",
-      "url": "https://andriiponomarenko.vercel.app",
-      "listedTitle": "Frontend Developer | React, Vue, Typescript",
       "status": "error",
       "error": "This operation was aborted"
     },
@@ -6417,44 +6370,6 @@
       "status": "ok"
     },
     {
-      "name": "Cedric Karungu",
-      "url": "https://cedric-karungu.vercel.app",
-      "listedTitle": "",
-      "emails": [
-        "ckarungu921@gmail.com",
-        "your@email.com"
-      ],
-      "github": [
-        "https://github.com/Cedric921",
-        "https://github.com/ever-co",
-        "https://github.com/ACHO-SYSTEM",
-        "https://github.com/HIURD",
-        "https://github.com/cedric921"
-      ],
-      "linkedin": "https://linkedin.com/in/cedric-karungu",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Vue",
-        "Angular",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Node.js",
-        "Express",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Tailwind",
-        "React Native"
-      ],
-      "experience": "5+ years",
-      "title": "Cédric Karungu - Portfolio",
-      "location": "IT Management with a Fullstack specialization from Goma Digital Academy, I am a multilingual collabo",
-      "status": "ok"
-    },
-    {
       "name": "Cemal Türkcan",
       "url": "https://cemalturkcan.com",
       "listedTitle": "",
@@ -8423,37 +8338,6 @@
       ],
       "experience": null,
       "title": "Dhruva Bhat S N",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Dhvanit Monpara",
-      "url": "https://dhvanitmonpara.in",
-      "listedTitle": "Full Stack Developer",
-      "emails": [
-        "hi@dhvanitmonpara.in"
-      ],
-      "github": [
-        "https://github.com/yourgithub",
-        "https://github.com/dhvanitmonpara"
-      ],
-      "linkedin": "https://linkedin.com/in/yourlinkedin",
-      "twitter": "https://x.com/dhvanitcantcode",
-      "stack": [
-        "React",
-        "TypeScript",
-        "Python",
-        "Go",
-        "Node.js",
-        "Express",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "MySQL",
-        "Redis"
-      ],
-      "experience": null,
-      "title": "Dhvanit Monpara",
       "location": null,
       "status": "ok"
     },
@@ -13502,31 +13386,6 @@
       "status": "ok"
     },
     {
-      "name": "Jorge Cortés",
-      "url": "https://jorgecortes.dev",
-      "listedTitle": "Full Stack Developer",
-      "emails": [],
-      "github": [
-        "https://github.com/jorgecortesdev"
-      ],
-      "linkedin": "https://www.linkedin.com/in/cortesmontiel",
-      "twitter": "https://twitter.com/jorgecortesdev",
-      "stack": [
-        "React",
-        "Vue",
-        "Angular",
-        "JavaScript",
-        "PHP",
-        "Laravel",
-        "MySQL",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Writing About PHP, Laravel, Vue.js & the Developer Journey | Jorge Cortés Dev",
-      "location": "building apps with PHP, Laravel, Vue",
-      "status": "ok"
-    },
-    {
       "name": "Joshua Chinwendu",
       "url": "http://joshualine.github.io",
       "listedTitle": "",
@@ -16258,28 +16117,6 @@
       "experience": null,
       "title": "Marc Backes &#x2F; Coding &amp; Tech",
       "location": "the screen and computer",
-      "status": "ok"
-    },
-    {
-      "name": "Marciano Mavungo",
-      "url": "https://marcmav.dev",
-      "listedTitle": "Frontend Software Engineer | vanillaJS",
-      "emails": [
-        "marcmav.dev@gmail.com"
-      ],
-      "github": [
-        "https://github.com/marcmav"
-      ],
-      "linkedin": "https://www.linkedin.com/in/marcianomavungo",
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        "Python",
-        "Go"
-      ],
-      "experience": null,
-      "title": "» marcmav",
-      "location": null,
       "status": "ok"
     },
     {
@@ -24178,13 +24015,6 @@
       "error": "timeout_prone_batch"
     },
     {
-      "name": "Sharif Rahat",
-      "url": "https://sharifrahat.com",
-      "listedTitle": "Full Stack Developer",
-      "status": "skipped",
-      "error": "timeout_prone_batch"
-    },
-    {
       "name": "Sharif",
       "url": "https://developersharif.github.io/me/",
       "listedTitle": "Full Stack Engineer",
@@ -24335,13 +24165,6 @@
       "name": "Shubham Dey",
       "url": "https://shubhamdey01.github.io",
       "listedTitle": "Student | AI/ML | Data Science",
-      "status": "skipped",
-      "error": "timeout_prone_batch"
-    },
-    {
-      "name": "Shubham Gaur",
-      "url": "https://shubhamessier.github.io/portfolio",
-      "listedTitle": "",
       "status": "skipped",
       "error": "timeout_prone_batch"
     },
@@ -28576,24 +28399,6 @@
       "status": "ok"
     },
     {
-      "name": "Mansha Qarib",
-      "url": "https://manshaqarib.vercel.app",
-      "listedTitle": "",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "JavaScript"
-      ],
-      "experience": null,
-      "title": "Mansha Qarib - Next.js Developer | React.js | Full Stack JavaScript",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Zahid Mushtaq",
       "url": "https://devzahid.in",
       "listedTitle": "Full Stack AI Developer",
@@ -32688,26 +32493,6 @@
       "status": "ok"
     },
     {
-      "name": "Walter Veriza",
-      "url": "https://walter-veriza.vercel.app",
-      "listedTitle": "Senior Product Owner | Product Manager & PMO",
-      "emails": [
-        "walterveriza@gmail.com"
-      ],
-      "github": [
-        "https://github.com/WalterVeriza"
-      ],
-      "linkedin": "https://www.linkedin.com/in/verizawalter",
-      "twitter": null,
-      "stack": [
-        "JavaScript"
-      ],
-      "experience": null,
-      "title": "Walter Veriza — Senior Product Owner · Product Manager · PMO | Madagascar & Remote",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Bassam Alaraby",
       "url": "https://bassamalaraby.me",
       "listedTitle": "CS Student | Web Dev",
@@ -34821,41 +34606,6 @@
       "experience": null,
       "title": "Shawn Osborne&#39;s Website",
       "location": "design to deployment",
-      "status": "ok"
-    },
-    {
-      "name": "Aarav Sharma",
-      "url": "https://aarav-sharma-liart.vercel.app",
-      "listedTitle": "Founder at Wensity | Sr. design engineer | UI/UX developer in Rune",
-      "emails": [
-        "hello@parthh.in"
-      ],
-      "github": [
-        "https://github.com/ksparth12"
-      ],
-      "linkedin": "https://linkedin.com/in/ksparth12",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Node.js",
-        "Express",
-        "AWS",
-        "Azure",
-        "GCP",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Aarav Sharma - Portfolio",
-      "location": "first impression to revenue, without losing technical quality or visual product polish",
       "status": "ok"
     },
     {
@@ -45585,36 +45335,6 @@
       "status": "ok"
     },
     {
-      "name": "Ayush Agarwal",
-      "url": "https://ayuuu-portfol-io.vercel.app/",
-      "listedTitle": "CS Undergrad | AI Engineer",
-      "emails": [
-        "agarwalayush190505@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Ayushagarwal-05"
-      ],
-      "linkedin": "https://www.linkedin.com/in/ayush-agarwal-39303728b",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Java",
-        "Node.js",
-        "Express",
-        "Flask",
-        "MongoDB",
-        "MySQL",
-        "Firebase"
-      ],
-      "experience": null,
-      "title": "Ayush Agarwal — AI &amp; Full-Stack Developer",
-      "location": "pipeline to production",
-      "status": "ok"
-    },
-    {
       "name": "Eduardo Calvo López",
       "url": "https://educalvolopez.com",
       "listedTitle": "AI Design Engineer | UI Engineering, Design Systems",
@@ -45637,31 +45357,6 @@
       "experience": null,
       "title": "Eduardo Calvo López | AI design engineer",
       "location": "now on I write them for someone who is searching for it",
-      "status": "ok"
-    },
-    {
-      "name": "Nirmal Kharal",
-      "url": "https://nirmalkharal.dev/",
-      "listedTitle": "Full Stack Developer",
-      "emails": [
-        "nirmalkharal40@gmail.com"
-      ],
-      "github": [
-        "https://github.com/kharalnirmal"
-      ],
-      "linkedin": "https://www.linkedin.com/in/kharalnirmal",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "PostgreSQL",
-        "MongoDB",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Nirmal Kharal | Full-Stack Developer in Lumbini, Nepal",
-      "location": null,
       "status": "ok"
     },
     {
@@ -45735,8 +45430,86 @@
       "status": "ok"
     },
     {
+      "name": "Ayush Agarwal",
+      "url": "https://ayuuu-portfol-io.vercel.app",
+      "listedTitle": "CS Undergrad | AI Engineer",
+      "emails": [
+        "agarwalayush190505@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Ayushagarwal-05"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ayush-agarwal-39303728b",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Java",
+        "Node.js",
+        "Express",
+        "Flask",
+        "MongoDB",
+        "MySQL",
+        "Firebase"
+      ],
+      "experience": null,
+      "title": "Ayush Agarwal — AI &amp; Full-Stack Developer",
+      "location": "pipeline to production",
+      "status": "ok"
+    },
+    {
+      "name": "Mridul Agrawal",
+      "url": "https://www.mridulagrawal.in",
+      "listedTitle": "Product Automation Analyst",
+      "emails": [
+        "mridulagrawal06@gmail.com"
+      ],
+      "github": [
+        "https://github.com/yarrmridul"
+      ],
+      "linkedin": "https://www.linkedin.com/in/mridul-agrawal-62029522b",
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Go",
+        "Java",
+        "Node.js"
+      ],
+      "experience": null,
+      "title": "Mridul Agrawal | Product, Automation & AI",
+      "location": "problems to products",
+      "status": "ok"
+    },
+    {
+      "name": "Nirmal Kharal",
+      "url": "https://nirmalkharal.dev",
+      "listedTitle": "Full Stack Developer",
+      "emails": [
+        "nirmalkharal40@gmail.com"
+      ],
+      "github": [
+        "https://github.com/kharalnirmal"
+      ],
+      "linkedin": "https://www.linkedin.com/in/kharalnirmal",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Nirmal Kharal | Full-Stack Developer in Lumbini, Nepal",
+      "location": null,
+      "status": "ok"
+    },
+    {
       "name": "SN0VV",
-      "url": "https://www.sn0vv.top/",
+      "url": "https://www.sn0vv.top",
       "listedTitle": "Developer | Three.js and interactive 3D",
       "emails": [],
       "github": [],
