@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-11-29T23:40:44.315Z",
-    "total": 2127,
-    "successful": 1819,
+    "scrapedAt": "2026-12-01T00:59:33.742Z",
+    "total": 2130,
+    "successful": 1822,
     "failed": 308,
-    "withEmail": 914,
-    "withGithub": 1231,
-    "withStack": 1507,
-    "withLinkedin": 1122,
-    "withTwitter": 491
+    "withEmail": 917,
+    "withGithub": 1234,
+    "withStack": 1510,
+    "withLinkedin": 1125,
+    "withTwitter": 492
   },
   "portfolios": [
     {
@@ -45518,6 +45518,95 @@
       "stack": [],
       "experience": null,
       "title": "SN0VV CITY — 把想法，建成一座城",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Brian Zhang",
+      "url": "https://brian-pz.vercel.app",
+      "listedTitle": "Software Engineer | Full Stack",
+      "emails": [
+        "brian.pz.987@gmail.com"
+      ],
+      "github": [
+        "https://github.com/that1potato",
+        "https://github.com/googlefonts",
+        "https://github.com/DDQXZcp"
+      ],
+      "linkedin": "https://www.linkedin.com/in/brian-pengfei-zhang",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Kotlin",
+        "Flask",
+        "Spring",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Brian Zhang",
+      "location": "it",
+      "status": "ok"
+    },
+    {
+      "name": "Raaju Pahlowan",
+      "url": "https://raajupahlowan.github.io/",
+      "listedTitle": "Software Engineer | iOS Developer",
+      "emails": [
+        "raajupahlowan@gmail.com"
+      ],
+      "github": [
+        "https://github.com/RaajuPahlowan"
+      ],
+      "linkedin": "https://www.linkedin.com/in/pahlowan",
+      "twitter": "https://twitter.com/RaajuPahlowan",
+      "stack": [
+        "JavaScript",
+        "Go",
+        "Java",
+        "PHP",
+        "Swift",
+        "MySQL",
+        "Firebase",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Raaju Pahlowan | iOS Developer (Swift, SwiftUI, UIKit) – Dhaka, Bangladesh",
+      "location": "Dhaka, Bangladesh",
+      "status": "ok"
+    },
+    {
+      "name": "Tushar Singh",
+      "url": "https://tusharsingh-sde.vercel.app",
+      "listedTitle": "AI/ML & Backend Systems Engineer | Agentic AI",
+      "emails": [
+        "tusharsingh.sde@gmail.com"
+      ],
+      "github": [
+        "https://github.com/tusharsingh-sde"
+      ],
+      "linkedin": "https://www.linkedin.com/in/tushar-singh-5037273b4",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Java",
+        "Azure",
+        "Docker",
+        "PostgreSQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Tushar Singh — AI/ML &amp; Backend Systems Engineer",
       "location": null,
       "status": "ok"
     }
