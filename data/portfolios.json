@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-01T00:59:33.742Z",
-    "total": 2130,
-    "successful": 1822,
+    "scrapedAt": "2026-12-03T06:12:29.758Z",
+    "total": 2134,
+    "successful": 1826,
     "failed": 308,
-    "withEmail": 917,
-    "withGithub": 1234,
-    "withStack": 1510,
-    "withLinkedin": 1125,
-    "withTwitter": 492
+    "withEmail": 920,
+    "withGithub": 1238,
+    "withStack": 1514,
+    "withLinkedin": 1128,
+    "withTwitter": 493
   },
   "portfolios": [
     {
@@ -45608,6 +45608,122 @@
       "experience": null,
       "title": "Tushar Singh — AI/ML &amp; Backend Systems Engineer",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Chandrika Mohan",
+      "url": "https://chandrikamohan.com",
+      "listedTitle": "Senior Full Stack Engineer | Team Lead",
+      "emails": [],
+      "github": [
+        "https://github.com/chandrika1993"
+      ],
+      "linkedin": "https://www.linkedin.com/in/chandrikamohan",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Angular",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "Node.js",
+        "Express",
+        "Spring",
+        "AWS",
+        "GCP",
+        "PostgreSQL",
+        "MySQL",
+        "Firebase",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Chandrika Mohan | Senior Full Stack Engineer &amp; Team Lead",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Daan Wentink",
+      "url": "https://webmaester.nl/",
+      "listedTitle": "Web Developer | Interactive Web Design",
+      "emails": [
+        "daan@webmaester.nl"
+      ],
+      "github": [
+        "https://github.com/Cyber-Space-nl"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "Rust",
+        "PHP"
+      ],
+      "experience": null,
+      "title": "WebMaester — digitale ambachtsmeester",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Nazarii Lesniak",
+      "url": "https://nazarii-lesniak-dev.vercel.app/en",
+      "listedTitle": "Software Engineer | React, Next.js, TypeScript",
+      "emails": [
+        "nazarii.lesniak@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Nazarii-Lesniak"
+      ],
+      "linkedin": "https://www.linkedin.com/in/nazarii-lesniak",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Go",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Tailwind",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Nazarii Lesniak — Software Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Yogender",
+      "url": "https://Yogender.me",
+      "listedTitle": "AI Systems & Full-Stack Developer",
+      "emails": [
+        "yogender.tech@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Yogi-ya",
+        "https://github.com/YOGI-YA",
+        "https://github.com/YogenderVermaa"
+      ],
+      "linkedin": "https://www.linkedin.com/in/yogendervermaa",
+      "twitter": "https://x.com/yogendervermaa",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Express",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind",
+        "GraphQL"
+      ],
+      "experience": null,
+      "title": "Yogender Verma — Full-Stack Developer &amp; AI Systems Engineer",
+      "location": "real production builds",
       "status": "ok"
     }
   ]
