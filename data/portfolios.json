@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-04T07:29:31.522Z",
-    "total": 2136,
-    "successful": 1828,
+    "scrapedAt": "2026-12-04T20:17:13.530Z",
+    "total": 2137,
+    "successful": 1829,
     "failed": 308,
-    "withEmail": 921,
-    "withGithub": 1239,
-    "withStack": 1516,
-    "withLinkedin": 1129,
+    "withEmail": 922,
+    "withGithub": 1240,
+    "withStack": 1517,
+    "withLinkedin": 1130,
     "withTwitter": 494
   },
   "portfolios": [
@@ -45770,6 +45770,43 @@
       ],
       "experience": null,
       "title": "Harish Balaji R | SWE Candidate",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Ukashatu Abdullahi",
+      "url": "https://ukashatu-portfolio.vercel.app",
+      "listedTitle": "Software Engineer | Backend Focused Full-Stack",
+      "emails": [
+        "ukasha.abdul.dev@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Ukashatu40"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ukashatu-abdullahi-17b4312b0",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Java",
+        "Node.js",
+        "Express",
+        "Spring",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Firebase",
+        "Tailwind",
+        "React Native"
+      ],
+      "experience": null,
+      "title": "Ukashatu Abdullahi, full-stack software engineer",
       "location": null,
       "status": "ok"
     }
