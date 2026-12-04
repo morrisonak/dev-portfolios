@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-03T06:12:29.758Z",
-    "total": 2134,
-    "successful": 1826,
+    "scrapedAt": "2026-12-04T07:29:31.522Z",
+    "total": 2136,
+    "successful": 1828,
     "failed": 308,
-    "withEmail": 920,
-    "withGithub": 1238,
-    "withStack": 1514,
-    "withLinkedin": 1128,
-    "withTwitter": 493
+    "withEmail": 921,
+    "withGithub": 1239,
+    "withStack": 1516,
+    "withLinkedin": 1129,
+    "withTwitter": 494
   },
   "portfolios": [
     {
@@ -45724,6 +45724,53 @@
       "experience": null,
       "title": "Yogender Verma — Full-Stack Developer &amp; AI Systems Engineer",
       "location": "real production builds",
+      "status": "ok"
+    },
+    {
+      "name": "Aditya Singh Rajput",
+      "url": "https://adityasinghrajput.me",
+      "listedTitle": "AI/ML Engineer | Full-Stack Developer",
+      "emails": [
+        "singhrajputaditya982@gmail.com"
+      ],
+      "github": [
+        "https://github.com/adii0018"
+      ],
+      "linkedin": "https://www.linkedin.com/in/adii001n",
+      "twitter": "https://x.com/adii0018",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Django",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Aditya Singh Rajput | AI/ML Engineer and Full-Stack Developer",
+      "location": "India",
+      "status": "ok"
+    },
+    {
+      "name": "Harish Balaji R",
+      "url": "https://harishbalajir.vercel.app",
+      "listedTitle": "CS Undergrad | Full Stack Developer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "Python"
+      ],
+      "experience": null,
+      "title": "Harish Balaji R | SWE Candidate",
+      "location": null,
       "status": "ok"
     }
   ]
