@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-04T20:17:13.530Z",
-    "total": 2137,
-    "successful": 1829,
+    "scrapedAt": "2026-12-06T23:54:16.572Z",
+    "total": 2139,
+    "successful": 1831,
     "failed": 308,
-    "withEmail": 922,
-    "withGithub": 1240,
-    "withStack": 1517,
-    "withLinkedin": 1130,
+    "withEmail": 924,
+    "withGithub": 1242,
+    "withStack": 1519,
+    "withLinkedin": 1132,
     "withTwitter": 494
   },
   "portfolios": [
@@ -45808,6 +45808,74 @@
       "experience": null,
       "title": "Ukashatu Abdullahi, full-stack software engineer",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Abdul Hanan",
+      "url": "https://funkyscientist.vercel.app",
+      "listedTitle": "Software Engineer",
+      "emails": [
+        "abdulhanan.sha256@gmail.com"
+      ],
+      "github": [
+        "https://github.com/funkyscientist"
+      ],
+      "linkedin": "https://www.linkedin.com/in/abdul-hanan-sh",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Svelte",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Kotlin",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Firebase",
+        "Flutter",
+        "React Native",
+        ".NET",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Abdul Hanan · Software Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Rakesh",
+      "url": "https://rakeshportfolio07.netlify.app/",
+      "listedTitle": "Computer Science Student | AI / Web developer",
+      "emails": [
+        "rakeshmtawargeri07@gmail.com"
+      ],
+      "github": [
+        "https://github.com/rakeshmtawargeri07-svg"
+      ],
+      "linkedin": "https://www.linkedin.com/in/rakesh-tawargeri-a1752b371",
+      "twitter": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Java",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Firebase",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Rakesh Tawargeri · rakesh.build",
+      "location": "the resume",
       "status": "ok"
     }
   ]
