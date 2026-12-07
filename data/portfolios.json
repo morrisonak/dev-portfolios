@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-06T23:54:16.572Z",
-    "total": 2139,
-    "successful": 1831,
-    "failed": 308,
-    "withEmail": 924,
-    "withGithub": 1242,
-    "withStack": 1519,
-    "withLinkedin": 1132,
-    "withTwitter": 494
+    "scrapedAt": "2026-12-07T06:09:29.248Z",
+    "total": 2133,
+    "successful": 1827,
+    "failed": 306,
+    "withEmail": 921,
+    "withGithub": 1239,
+    "withStack": 1514,
+    "withLinkedin": 1130,
+    "withTwitter": 493
   },
   "portfolios": [
     {
@@ -9789,34 +9789,6 @@
       "experience": null,
       "title": "Fidalgo - Software Developer",
       "location": "Leicester, currently working at Prolific as a Software Engineer",
-      "status": "ok"
-    },
-    {
-      "name": "Fikri Izzuddin",
-      "url": "https://oyi77.github.io",
-      "listedTitle": "Technical Lead | System Architect & Web3",
-      "emails": [],
-      "github": [
-        "https://github.com/oyi77",
-        "https://github.com/jokogendeng77"
-      ],
-      "linkedin": null,
-      "twitter": "https://x.com/this_is_paijo",
-      "stack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Go",
-        "Node.js",
-        "AWS",
-        "Docker",
-        "Kubernetes",
-        "PostgreSQL"
-      ],
-      "experience": "7+ years",
-      "title": "Lead Software Engineer | Portfolio Hub",
-      "location": "the main page, press",
       "status": "ok"
     },
     {
@@ -24344,13 +24316,6 @@
       "error": "timeout_prone_batch"
     },
     {
-      "name": "Stefan Topalovic",
-      "url": "https://www.stefantopalovic.com",
-      "listedTitle": "",
-      "status": "skipped",
-      "error": "timeout_prone_batch"
-    },
-    {
       "name": "Stephanie Lin",
       "url": "https://lin-stephanie.github.io",
       "listedTitle": "",
@@ -24872,13 +24837,6 @@
       "name": "Varun Dey",
       "url": "https://varundey.me",
       "listedTitle": "",
-      "status": "skipped",
-      "error": "timeout_prone_batch"
-    },
-    {
-      "name": "Vatsal Patel",
-      "url": "https://vatsalpatel.vercel.app",
-      "listedTitle": "Software Developer | Ai/Ml Engineer",
       "status": "skipped",
       "error": "timeout_prone_batch"
     },
@@ -27590,38 +27548,6 @@
       "experience": null,
       "title": "Naseem Khan - Developer, Freelancer &amp; Problem Solver",
       "location": "Pakistan, available globally",
-      "status": "ok"
-    },
-    {
-      "name": "Uday Ahire",
-      "url": "https://udayahireexe.vercel.app",
-      "listedTitle": "Design Engineer | Frontend Developer",
-      "emails": [
-        "auday248@outlook.com"
-      ],
-      "github": [
-        "https://github.com/udayahire2"
-      ],
-      "linkedin": "https://www.linkedin.com/in/uday-ahire-0855b22b4",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Rust",
-        "PHP",
-        "Node.js",
-        "AWS",
-        "GCP",
-        "Kubernetes",
-        "PostgreSQL",
-        "MySQL",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Developer Dashboard",
-      "location": "last month",
       "status": "ok"
     },
     {
@@ -40307,35 +40233,6 @@
       "status": "ok"
     },
     {
-      "name": "Gaurav Kashyap",
-      "url": "https://gauravgrv.vercel.app",
-      "listedTitle": "AI/ML Engineer | Full-Stack Developer",
-      "emails": [
-        "gauravgk2244@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Gaurav-1008"
-      ],
-      "linkedin": "https://linkedin.com/in/gaurav-kashyapp",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Node.js",
-        "Docker",
-        "PostgreSQL",
-        "MySQL"
-      ],
-      "experience": null,
-      "title": "Gaurav Kashyap — Machine Learning Engineer &amp; Full-Stack Developer",
-      "location": "three services I had already built, and a knowledge base that answers questions about itself",
-      "status": "ok"
-    },
-    {
       "name": "Naresh Khatri",
       "url": "https://nareshkhatri.dev",
       "listedTitle": "",
@@ -44268,30 +44165,6 @@
       "status": "ok"
     },
     {
-      "name": "Sujeeth Sundarajan Rajkumar",
-      "url": "https://sujeethsr.com",
-      "listedTitle": "AI Engineer | Software Engineer",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Node.js",
-        "AWS",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB"
-      ],
-      "experience": null,
-      "title": "Sujeeth Sundarajan Rajkumar — AI Engineer",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "DeenFoool",
       "url": "https://deenfoool.github.io/portfolio/",
       "listedTitle": "Software Developer | Windows Apps, Web Tools & Games",
@@ -45556,61 +45429,6 @@
       "status": "ok"
     },
     {
-      "name": "Raaju Pahlowan",
-      "url": "https://raajupahlowan.github.io/",
-      "listedTitle": "Software Engineer | iOS Developer",
-      "emails": [
-        "raajupahlowan@gmail.com"
-      ],
-      "github": [
-        "https://github.com/RaajuPahlowan"
-      ],
-      "linkedin": "https://www.linkedin.com/in/pahlowan",
-      "twitter": "https://twitter.com/RaajuPahlowan",
-      "stack": [
-        "JavaScript",
-        "Go",
-        "Java",
-        "PHP",
-        "Swift",
-        "MySQL",
-        "Firebase",
-        ".NET"
-      ],
-      "experience": null,
-      "title": "Raaju Pahlowan | iOS Developer (Swift, SwiftUI, UIKit) – Dhaka, Bangladesh",
-      "location": "Dhaka, Bangladesh",
-      "status": "ok"
-    },
-    {
-      "name": "Tushar Singh",
-      "url": "https://tusharsingh-sde.vercel.app",
-      "listedTitle": "AI/ML & Backend Systems Engineer | Agentic AI",
-      "emails": [
-        "tusharsingh.sde@gmail.com"
-      ],
-      "github": [
-        "https://github.com/tusharsingh-sde"
-      ],
-      "linkedin": "https://www.linkedin.com/in/tushar-singh-5037273b4",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Java",
-        "Azure",
-        "Docker",
-        "PostgreSQL",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Tushar Singh — AI/ML &amp; Backend Systems Engineer",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Chandrika Mohan",
       "url": "https://chandrikamohan.com",
       "listedTitle": "Senior Full Stack Engineer | Team Lead",
@@ -45639,27 +45457,6 @@
       ],
       "experience": null,
       "title": "Chandrika Mohan | Senior Full Stack Engineer &amp; Team Lead",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Daan Wentink",
-      "url": "https://webmaester.nl/",
-      "listedTitle": "Web Developer | Interactive Web Design",
-      "emails": [
-        "daan@webmaester.nl"
-      ],
-      "github": [
-        "https://github.com/Cyber-Space-nl"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "Rust",
-        "PHP"
-      ],
-      "experience": null,
-      "title": "WebMaester — digitale ambachtsmeester",
       "location": null,
       "status": "ok"
     },
@@ -45847,8 +45644,72 @@
       "status": "ok"
     },
     {
+      "name": "Akshay Sarode",
+      "url": "https://akshaysarode.com/",
+      "listedTitle": "Creative Technologist | Interactive 3D & Robotics",
+      "emails": [],
+      "github": [
+        "https://github.com/axysar"
+      ],
+      "linkedin": "https://www.linkedin.com/in/akshay-sarode",
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Akshay Sarode | Creative Technologist",
+      "location": "brief to asset set",
+      "status": "ok"
+    },
+    {
+      "name": "Daan Wentink",
+      "url": "https://webmaester.nl",
+      "listedTitle": "Web Developer | Interactive Web Design",
+      "emails": [
+        "daan@webmaester.nl"
+      ],
+      "github": [
+        "https://github.com/Cyber-Space-nl"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "Rust",
+        "PHP"
+      ],
+      "experience": null,
+      "title": "WebMaester — digitale ambachtsmeester",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Raaju Pahlowan",
+      "url": "https://raajupahlowan.github.io",
+      "listedTitle": "Software Engineer | iOS Developer",
+      "emails": [
+        "raajupahlowan@gmail.com"
+      ],
+      "github": [
+        "https://github.com/RaajuPahlowan"
+      ],
+      "linkedin": "https://www.linkedin.com/in/pahlowan",
+      "twitter": "https://twitter.com/RaajuPahlowan",
+      "stack": [
+        "JavaScript",
+        "Go",
+        "Java",
+        "PHP",
+        "Swift",
+        "MySQL",
+        "Firebase",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Raaju Pahlowan | iOS Developer (Swift, SwiftUI, UIKit) – Dhaka, Bangladesh",
+      "location": "Dhaka, Bangladesh",
+      "status": "ok"
+    },
+    {
       "name": "Rakesh",
-      "url": "https://rakeshportfolio07.netlify.app/",
+      "url": "https://rakeshportfolio07.netlify.app",
       "listedTitle": "Computer Science Student | AI / Web developer",
       "emails": [
         "rakeshmtawargeri07@gmail.com"
