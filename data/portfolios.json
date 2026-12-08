@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-07T06:09:29.248Z",
-    "total": 2133,
-    "successful": 1827,
+    "scrapedAt": "2026-12-08T01:14:53.755Z",
+    "total": 2134,
+    "successful": 1828,
     "failed": 306,
     "withEmail": 921,
-    "withGithub": 1239,
-    "withStack": 1514,
-    "withLinkedin": 1130,
+    "withGithub": 1240,
+    "withStack": 1515,
+    "withLinkedin": 1131,
     "withTwitter": 493
   },
   "portfolios": [
@@ -1617,31 +1617,6 @@
       "experience": null,
       "title": "Home | Aditya Punmiya",
       "location": "start to finish",
-      "status": "ok"
-    },
-    {
-      "name": "Aditya Rahmad",
-      "url": "https://adxxya30.vercel.app",
-      "listedTitle": "Software Developer",
-      "emails": [
-        "adityaofficial714@gmail.com",
-        "your@email.com"
-      ],
-      "github": [
-        "https://github.com/AdityaZxxx"
-      ],
-      "linkedin": null,
-      "twitter": "https://x.com/0xtsKid",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Go"
-      ],
-      "experience": null,
-      "title": "Aditya Rahmad - Developer and Tech Enthusiast",
-      "location": null,
       "status": "ok"
     },
     {
@@ -45737,6 +45712,50 @@
       "experience": null,
       "title": "Rakesh Tawargeri · rakesh.build",
       "location": "the resume",
+      "status": "ok"
+    },
+    {
+      "name": "Aditya Rahmad",
+      "url": "https://adityazxxx.vercel.app",
+      "listedTitle": "Software Developer",
+      "emails": [
+        "adityaofficial714@gmail.com"
+      ],
+      "github": [
+        "https://github.com/AdityaZxxx"
+      ],
+      "linkedin": null,
+      "twitter": "https://x.com/0xtsKid",
+      "stack": [
+        "Go"
+      ],
+      "experience": null,
+      "title": "Aditya Rahmad",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Ignazio Crocchiolo",
+      "url": "https://grithat.dev",
+      "listedTitle": "CS Student, Former Software Engineer | C, C++, Terminal Tools",
+      "emails": [],
+      "github": [
+        "https://github.com/GritHat"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ignazio-crocchiolo",
+      "twitter": null,
+      "stack": [
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Go",
+        "PHP"
+      ],
+      "experience": null,
+      "title": "Ignazio Crocchiolo · grithat.dev",
+      "location": "the illegal sale of medicines online",
       "status": "ok"
     }
   ]
