@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-08T01:14:53.755Z",
-    "total": 2134,
-    "successful": 1828,
+    "scrapedAt": "2026-12-09T19:56:29.880Z",
+    "total": 2138,
+    "successful": 1832,
     "failed": 306,
-    "withEmail": 921,
-    "withGithub": 1240,
-    "withStack": 1515,
-    "withLinkedin": 1131,
-    "withTwitter": 493
+    "withEmail": 923,
+    "withGithub": 1242,
+    "withStack": 1517,
+    "withLinkedin": 1132,
+    "withTwitter": 494
   },
   "portfolios": [
     {
@@ -3954,36 +3954,6 @@
       ],
       "experience": null,
       "title": "Aryan Hooda | Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Aryan Maurya",
-      "url": "https://amsrportfolio.netlify.app",
-      "listedTitle": "Full Stack Web + App + Game Developer",
-      "emails": [
-        "aauryagk12@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Aryan0-1Maurya"
-      ],
-      "linkedin": "https://www.linkedin.com/in/aryan-maurya-692047253",
-      "twitter": null,
-      "stack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Go",
-        "Java",
-        "Ruby",
-        "PHP",
-        "Swift",
-        "Kotlin",
-        "GraphQL"
-      ],
-      "experience": null,
-      "title": "AMSR Portfolio",
       "location": null,
       "status": "ok"
     },
@@ -45756,6 +45726,126 @@
       "experience": null,
       "title": "Ignazio Crocchiolo · grithat.dev",
       "location": "the illegal sale of medicines online",
+      "status": "ok"
+    },
+    {
+      "name": "Aryan Maurya",
+      "url": "https://portfolio.amsrworld.com/",
+      "listedTitle": "Full Stack Developer & Hacker",
+      "emails": [
+        "devel@kali.org"
+      ],
+      "github": [
+        "https://github.com/Aryan0-1Maurya"
+      ],
+      "linkedin": "https://www.linkedin.com/in/aryan-maurya-692047253",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Angular",
+        "Svelte",
+        "Next.js",
+        "Nuxt",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Java",
+        "Ruby",
+        "PHP",
+        "Kotlin",
+        "Node.js",
+        "Express",
+        "Laravel",
+        "AWS"
+      ],
+      "experience": null,
+      "title": "Aryan Maurya — Full Stack Developer &amp; Ethical Hacker | Portfolio",
+      "location": "Gorakhpur, Uttar Pradesh, India",
+      "status": "ok"
+    },
+    {
+      "name": "Khadija Shiraz",
+      "url": "https://codegrey4-software-dev-portfolio.vercel.app",
+      "listedTitle": "Software Developer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Khadija Shiraz — Portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Merdekiyos Tasew",
+      "url": "https://merdekiyos-tasew-portofolio.vercel.app/",
+      "listedTitle": "Full-Stack & Software Engineer | C#, Next.js, Flutter, TypeScript",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Merdekiyos Tasew | Full-Stack &amp; Software Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Muhammad Awwab Khan",
+      "url": "https://mawwabkhan.com",
+      "listedTitle": "Software Engineer | Full-Stack & AI Engineering",
+      "emails": [
+        "mawwabkhank2006@gmail.com"
+      ],
+      "github": [
+        "https://github.com/M-Awwab-Khan"
+      ],
+      "linkedin": "https://www.linkedin.com/in/muhammad-awwab-khan",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "PostgreSQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Awwab.md",
+      "location": "the vault at build time",
+      "status": "ok"
+    },
+    {
+      "name": "Musa Ali",
+      "url": "https://musaali.vercel.app",
+      "listedTitle": "Full Stack Developer | AI Agents & Web3",
+      "emails": [
+        "musa143ais@gmail.com"
+      ],
+      "github": [
+        "https://github.com/MusaAis",
+        "https://github.com/KudiArc"
+      ],
+      "linkedin": null,
+      "twitter": "https://x.com/Musa_Ais",
+      "stack": [
+        "React",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Flask"
+      ],
+      "experience": null,
+      "title": "Musa Ali (Musa Ais)",
+      "location": "architecture to deployment",
       "status": "ok"
     }
   ]
