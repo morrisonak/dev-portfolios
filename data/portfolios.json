@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-09T19:56:29.880Z",
-    "total": 2138,
-    "successful": 1832,
+    "scrapedAt": "2026-12-10T12:56:45.532Z",
+    "total": 2141,
+    "successful": 1835,
     "failed": 306,
-    "withEmail": 923,
-    "withGithub": 1242,
-    "withStack": 1517,
-    "withLinkedin": 1132,
+    "withEmail": 925,
+    "withGithub": 1244,
+    "withStack": 1519,
+    "withLinkedin": 1133,
     "withTwitter": 494
   },
   "portfolios": [
@@ -44927,28 +44927,6 @@
       "status": "ok"
     },
     {
-      "name": "Harsh Tiwari",
-      "url": "https://portfolio-geld-zuersts-projects.vercel.app",
-      "listedTitle": "Full Stack Developer | AI Enthusiast",
-      "emails": [
-        "harsh.tiwari7112@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Geld-zuerst"
-      ],
-      "linkedin": "https://www.linkedin.com/in/harshkumartiwari7112",
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        "Python",
-        "Django"
-      ],
-      "experience": null,
-      "title": "Harsh Tiwari — Builder &amp; Learner",
-      "location": "the ground up",
-      "status": "ok"
-    },
-    {
       "name": "Oleg Vishnevsky",
       "url": "https://lovelyfriendly.com",
       "listedTitle": "Design Director | Design Engineer",
@@ -45846,6 +45824,88 @@
       "experience": null,
       "title": "Musa Ali (Musa Ais)",
       "location": "architecture to deployment",
+      "status": "ok"
+    },
+    {
+      "name": "Álvaro Rodríguez Saborit",
+      "url": "https://www.alvarodriguezsabor.it",
+      "listedTitle": "Software Developer | Full Stack & Integrations",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "alvarodriguez-portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Damian Mendoza",
+      "url": "https://site.damianmdz.workers.dev/en/",
+      "listedTitle": "Web Developer",
+      "emails": [
+        "iamdamian@proton.me"
+      ],
+      "github": [
+        "https://github.com/isdamian"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "Go"
+      ],
+      "experience": null,
+      "title": "Damian Mendoza",
+      "location": "a single image",
+      "status": "ok"
+    },
+    {
+      "name": "Harsh Kumar Tiwari",
+      "url": "https://portfolio-geld-zuersts-projects.vercel.app/",
+      "listedTitle": "Full Stack Developer | AI Enthusiast",
+      "emails": [
+        "harsh.tiwari7112@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Geld-zuerst"
+      ],
+      "linkedin": "https://www.linkedin.com/in/harshkumartiwari7112",
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Python",
+        "Django"
+      ],
+      "experience": null,
+      "title": "Harsh Tiwari — Builder &amp; Learner",
+      "location": "the ground up",
+      "status": "ok"
+    },
+    {
+      "name": "Rifqi Banu Safingi",
+      "url": "https://rifqibanusafingi.vercel.app/",
+      "listedTitle": "Software Developer | Game Developer",
+      "emails": [
+        "rifqibanusafingi11@gmail.com"
+      ],
+      "github": [
+        "https://github.com/rifqi011"
+      ],
+      "linkedin": "https://www.linkedin.com/in/rifqi-banu-safingi-94b36b302",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Go",
+        "Laravel",
+        "PostgreSQL",
+        "MySQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Rifqi Banu Safingi",
+      "location": null,
       "status": "ok"
     }
   ]
