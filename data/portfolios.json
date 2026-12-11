@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-10T12:56:45.532Z",
-    "total": 2141,
-    "successful": 1835,
+    "scrapedAt": "2026-12-11T08:52:11.804Z",
+    "total": 2142,
+    "successful": 1836,
     "failed": 306,
-    "withEmail": 925,
-    "withGithub": 1244,
-    "withStack": 1519,
-    "withLinkedin": 1133,
+    "withEmail": 926,
+    "withGithub": 1245,
+    "withStack": 1520,
+    "withLinkedin": 1134,
     "withTwitter": 494
   },
   "portfolios": [
@@ -45905,6 +45905,35 @@
       ],
       "experience": null,
       "title": "Rifqi Banu Safingi",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Shivam Mahajan",
+      "url": "https://shivammahajan.com",
+      "listedTitle": "Software Engineer | Backend & Open Source",
+      "emails": [
+        "shivammahajan.mail@gmail.com"
+      ],
+      "github": [
+        "https://github.com/smresponsibilities"
+      ],
+      "linkedin": "https://www.linkedin.com/in/mahajanshivam",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Kotlin",
+        "Node.js",
+        "Docker"
+      ],
+      "experience": null,
+      "title": "Shivam Mahajan — Software Developer",
       "location": null,
       "status": "ok"
     }
