@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-11T08:52:11.804Z",
-    "total": 2142,
-    "successful": 1836,
-    "failed": 306,
-    "withEmail": 926,
-    "withGithub": 1245,
-    "withStack": 1520,
-    "withLinkedin": 1134,
-    "withTwitter": 494
+    "scrapedAt": "2026-12-12T05:03:52.951Z",
+    "total": 2144,
+    "successful": 1839,
+    "failed": 305,
+    "withEmail": 929,
+    "withGithub": 1248,
+    "withStack": 1523,
+    "withLinkedin": 1136,
+    "withTwitter": 495
   },
   "portfolios": [
     {
@@ -23750,13 +23750,6 @@
       "error": "timeout_prone_batch"
     },
     {
-      "name": "Sayed Anowar",
-      "url": "https://sayedanowar.netlify.app",
-      "listedTitle": "Freelance Web Developer",
-      "status": "skipped",
-      "error": "timeout_prone_batch"
-    },
-    {
       "name": "Sayyed",
       "url": "https://sayyedrabeeh.github.io/portfoliyo/",
       "listedTitle": "Full Stack Developer",
@@ -45935,6 +45928,83 @@
       "experience": null,
       "title": "Shivam Mahajan — Software Developer",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Amitoshdeep Singh",
+      "url": "https://amitosh.site",
+      "listedTitle": "Infrastructure & Application Developer | Next.js | Developer Tools",
+      "emails": [
+        "amitosh1999@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Amitoshdeep"
+      ],
+      "linkedin": "https://www.linkedin.com/in/amitoshdeep",
+      "twitter": null,
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "MongoDB"
+      ],
+      "experience": null,
+      "title": "Amitoshdeep Singh",
+      "location": "Scratch",
+      "status": "ok"
+    },
+    {
+      "name": "Gurveerpartap singh",
+      "url": "https://gurveer.vercel.app",
+      "listedTitle": "FullStack Developer | Intern",
+      "emails": [
+        "gurveerpartapsingh7595@gmail.com"
+      ],
+      "github": [
+        "https://github.com/gurveertas"
+      ],
+      "linkedin": "https://linkedin.com/in/gurveerdev",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Express",
+        "AWS",
+        "MongoDB",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Sayed Anowar",
+      "url": "https://sayedanowar.vercel.app",
+      "listedTitle": "",
+      "emails": [
+        "sayedanowar.dev@gmail.com"
+      ],
+      "github": [
+        "https://github.com/iamsayedanowar"
+      ],
+      "linkedin": null,
+      "twitter": "https://x.com/iamsayedanowar",
+      "stack": [
+        "React",
+        "Next.js",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Firebase",
+        "Tailwind",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Sayed Anowar - Full-stack Developer",
+      "location": "OpenWeatherMap",
       "status": "ok"
     }
   ]
