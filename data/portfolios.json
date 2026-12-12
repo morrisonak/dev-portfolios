@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-12T05:03:52.951Z",
-    "total": 2144,
-    "successful": 1839,
+    "scrapedAt": "2026-12-12T21:31:48.508Z",
+    "total": 2145,
+    "successful": 1840,
     "failed": 305,
     "withEmail": 929,
-    "withGithub": 1248,
-    "withStack": 1523,
-    "withLinkedin": 1136,
-    "withTwitter": 495
+    "withGithub": 1249,
+    "withStack": 1524,
+    "withLinkedin": 1137,
+    "withTwitter": 496
   },
   "portfolios": [
     {
@@ -46005,6 +46005,25 @@
       "experience": null,
       "title": "Sayed Anowar - Full-stack Developer",
       "location": "OpenWeatherMap",
+      "status": "ok"
+    },
+    {
+      "name": "Steve Odumbe",
+      "url": "https://www.steveodumbe.works/",
+      "listedTitle": "Software Developer | Communication, Design & Digital Systems",
+      "emails": [],
+      "github": [
+        "https://github.com/StevetheRebel"
+      ],
+      "linkedin": "https://www.linkedin.com/in/steveokoth",
+      "twitter": "https://x.com/SteveOok",
+      "stack": [
+        "Next.js",
+        "PostgreSQL"
+      ],
+      "experience": null,
+      "title": "Steve Odumbe | Communication, Design &amp; Development",
+      "location": "the practice",
       "status": "ok"
     }
   ]
