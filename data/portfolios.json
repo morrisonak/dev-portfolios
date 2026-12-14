@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-12T21:31:48.508Z",
-    "total": 2145,
-    "successful": 1840,
+    "scrapedAt": "2026-12-14T03:12:36.375Z",
+    "total": 2143,
+    "successful": 1838,
     "failed": 305,
     "withEmail": 929,
-    "withGithub": 1249,
-    "withStack": 1524,
+    "withGithub": 1247,
+    "withStack": 1523,
     "withLinkedin": 1137,
-    "withTwitter": 496
+    "withTwitter": 495
   },
   "portfolios": [
     {
@@ -410,32 +410,6 @@
       "experience": null,
       "title": "Aayush Bharti - Developer, Freelancer &amp; Problem Solver",
       "location": "India, available globally",
-      "status": "ok"
-    },
-    {
-      "name": "Aayush Mishra",
-      "url": "https://aayush-mishra.xyz",
-      "listedTitle": "Front-End Developer",
-      "emails": [
-        "aayushmishra1105@gmail.com"
-      ],
-      "github": [
-        "https://github.com/aayushmishramechatronics"
-      ],
-      "linkedin": "https://www.linkedin.com/in/aayush-anil-mishra",
-      "twitter": "https://x.com/aayushmishra",
-      "stack": [
-        "React",
-        "Next.js",
-        "Python",
-        "PostgreSQL",
-        "MongoDB",
-        "GraphQL",
-        "React Native"
-      ],
-      "experience": null,
-      "title": "Aayush Mishra",
-      "location": "Images and Translate it into any Indian Language of your Convenience",
       "status": "ok"
     },
     {
@@ -1104,30 +1078,6 @@
       "stack": [],
       "experience": null,
       "title": "Abhishek Panthee - Personal Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Abhishek Sah",
-      "url": "https://www.abhisheksah.dev",
-      "listedTitle": "Software Engineer",
-      "emails": [
-        "sah755146@gmail.com"
-      ],
-      "github": [
-        "https://github.com/abhisheksahdev"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "TypeScript",
-        "MongoDB",
-        "Firebase",
-        "Flutter"
-      ],
-      "experience": null,
-      "title": "Abhishek Sah",
       "location": null,
       "status": "ok"
     },
@@ -4870,20 +4820,6 @@
       "experience": null,
       "title": "Ayush Kumar Gupta | Full Stack Developer",
       "location": "crafting intuitive UIs to designing scalable backends, I build products that are fast, reliable, and",
-      "status": "ok"
-    },
-    {
-      "name": "Ayush Kumar",
-      "url": "https://ayushj.is-a.dev",
-      "listedTitle": "",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Ayush Kumar",
-      "location": "Delhi, India",
       "status": "ok"
     },
     {
@@ -20581,28 +20517,6 @@
       "status": "ok"
     },
     {
-      "name": "Pranshu Patel",
-      "url": "https://pranshu05.vercel.app",
-      "listedTitle": "",
-      "emails": [],
-      "github": [
-        "https://github.com/pranshu05"
-      ],
-      "linkedin": "https://linkedin.com/in/pranshu05",
-      "twitter": "https://twitter.com/pranshu_05",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Node.js"
-      ],
-      "experience": null,
-      "title": "Pranshu05 | Full Stack Developer Portfolio",
-      "location": "India",
-      "status": "ok"
-    },
-    {
       "name": "Prashant Khandelwal",
       "url": "https://prashantk.dev",
       "listedTitle": "",
@@ -22905,34 +22819,6 @@
       "experience": null,
       "title": "Sachin Srinivasan | Portfolio",
       "location": "Mysuru",
-      "status": "ok"
-    },
-    {
-      "name": "Saeid Doroudi",
-      "url": "https://saeiddoroudi.ir",
-      "listedTitle": "",
-      "emails": [],
-      "github": [
-        "https://github.com/doroudi"
-      ],
-      "linkedin": null,
-      "twitter": "https://x.com/0xKaiBi",
-      "stack": [
-        "Vue",
-        "Angular",
-        "Astro",
-        "TypeScript",
-        "JavaScript",
-        "Azure",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Flutter"
-      ],
-      "experience": null,
-      "title": "Saeid Doroudi",
-      "location": null,
       "status": "ok"
     },
     {
@@ -29860,37 +29746,6 @@
       "status": "ok"
     },
     {
-      "name": "kenTom",
-      "url": "https://kentom.co.ke",
-      "listedTitle": "Software Developer",
-      "emails": [
-        "me@kentom.co.ke"
-      ],
-      "github": [
-        "https://github.com/Raccoon254"
-      ],
-      "linkedin": "https://www.linkedin.com/in/steve-tom-822a81230",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Svelte",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Go",
-        "Java",
-        "PHP",
-        "Kotlin",
-        "Node.js",
-        "Laravel"
-      ],
-      "experience": null,
-      "title": "kenTom · Steve Tom · Full-Stack Developer in Kenya",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Aabu Sayed",
       "url": "https://aabu-sayed-portfolio.vercel.app",
       "listedTitle": "Software Engineer & Web Developer",
@@ -32743,40 +32598,6 @@
       ],
       "experience": null,
       "title": "Muhammad Taha Nawab — Full-Stack Developer",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Muhammed Ijlan",
-      "url": "https://ijlan.dev",
-      "listedTitle": "",
-      "emails": [
-        "ijlan.dev@gmail.com",
-        "you@email.com"
-      ],
-      "github": [
-        "https://github.com/muhammed-ijlan"
-      ],
-      "linkedin": "https://linkedin.com/in/ijlan",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "AWS",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "MySQL",
-        "Firebase",
-        "Tailwind",
-        "GraphQL"
-      ],
-      "experience": null,
-      "title": "Muhammed Ijlan — Senior Web Developer",
       "location": null,
       "status": "ok"
     },
@@ -37722,38 +37543,6 @@
       "status": "ok"
     },
     {
-      "name": "Amir Sohail",
-      "url": "http://portfolio.proaikit.com",
-      "listedTitle": "",
-      "emails": [
-        "sohailak825@gmail.com",
-        "your@email.com"
-      ],
-      "github": [
-        "https://github.com/sohranikhan"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Kotlin",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Firebase",
-        "Tailwind",
-        "React Native",
-        "WordPress"
-      ],
-      "experience": null,
-      "title": "Amir Sohail | Full Stack Developer",
-      "location": "startup websites and eCommerce platforms to custom business solutions",
-      "status": "ok"
-    },
-    {
       "name": "Anuj Khurana",
       "url": "https://aanujkhurana.github.io",
       "listedTitle": "Software Engineer",
@@ -40013,37 +39802,6 @@
       "experience": null,
       "title": "Aadarsh Rai",
       "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Abdul Jaber",
-      "url": "https://ajseven.me",
-      "listedTitle": "",
-      "emails": [],
-      "github": [
-        "https://github.com/aj-seven",
-        "https://github.com/donetoday-app"
-      ],
-      "linkedin": "https://www.linkedin.com/in/ajseven",
-      "twitter": "https://x.com/its_ajseven",
-      "stack": [
-        "React",
-        "Next.js",
-        "Astro",
-        "TypeScript",
-        "Python",
-        "Node.js",
-        "Express",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "MySQL",
-        "Tailwind",
-        "Flutter"
-      ],
-      "experience": null,
-      "title": "AJ",
-      "location": "Andhra Pradesh, India",
       "status": "ok"
     },
     {
@@ -45560,22 +45318,6 @@
       "status": "ok"
     },
     {
-      "name": "Akshay Sarode",
-      "url": "https://akshaysarode.com/",
-      "listedTitle": "Creative Technologist | Interactive 3D & Robotics",
-      "emails": [],
-      "github": [
-        "https://github.com/axysar"
-      ],
-      "linkedin": "https://www.linkedin.com/in/akshay-sarode",
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Akshay Sarode | Creative Technologist",
-      "location": "brief to asset set",
-      "status": "ok"
-    },
-    {
       "name": "Daan Wentink",
       "url": "https://webmaester.nl",
       "listedTitle": "Web Developer | Interactive Web Design",
@@ -45700,45 +45442,6 @@
       "status": "ok"
     },
     {
-      "name": "Aryan Maurya",
-      "url": "https://portfolio.amsrworld.com/",
-      "listedTitle": "Full Stack Developer & Hacker",
-      "emails": [
-        "devel@kali.org"
-      ],
-      "github": [
-        "https://github.com/Aryan0-1Maurya"
-      ],
-      "linkedin": "https://www.linkedin.com/in/aryan-maurya-692047253",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Vue",
-        "Angular",
-        "Svelte",
-        "Next.js",
-        "Nuxt",
-        "Astro",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Rust",
-        "Go",
-        "Java",
-        "Ruby",
-        "PHP",
-        "Kotlin",
-        "Node.js",
-        "Express",
-        "Laravel",
-        "AWS"
-      ],
-      "experience": null,
-      "title": "Aryan Maurya — Full Stack Developer &amp; Ethical Hacker | Portfolio",
-      "location": "Gorakhpur, Uttar Pradesh, India",
-      "status": "ok"
-    },
-    {
       "name": "Khadija Shiraz",
       "url": "https://codegrey4-software-dev-portfolio.vercel.app",
       "listedTitle": "Software Developer",
@@ -45749,20 +45452,6 @@
       "stack": [],
       "experience": null,
       "title": "Khadija Shiraz — Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Merdekiyos Tasew",
-      "url": "https://merdekiyos-tasew-portofolio.vercel.app/",
-      "listedTitle": "Full-Stack & Software Engineer | C#, Next.js, Flutter, TypeScript",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Merdekiyos Tasew | Full-Stack &amp; Software Engineer",
       "location": null,
       "status": "ok"
     },
@@ -45854,54 +45543,6 @@
       "status": "ok"
     },
     {
-      "name": "Harsh Kumar Tiwari",
-      "url": "https://portfolio-geld-zuersts-projects.vercel.app/",
-      "listedTitle": "Full Stack Developer | AI Enthusiast",
-      "emails": [
-        "harsh.tiwari7112@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Geld-zuerst"
-      ],
-      "linkedin": "https://www.linkedin.com/in/harshkumartiwari7112",
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        "Python",
-        "Django"
-      ],
-      "experience": null,
-      "title": "Harsh Tiwari — Builder &amp; Learner",
-      "location": "the ground up",
-      "status": "ok"
-    },
-    {
-      "name": "Rifqi Banu Safingi",
-      "url": "https://rifqibanusafingi.vercel.app/",
-      "listedTitle": "Software Developer | Game Developer",
-      "emails": [
-        "rifqibanusafingi11@gmail.com"
-      ],
-      "github": [
-        "https://github.com/rifqi011"
-      ],
-      "linkedin": "https://www.linkedin.com/in/rifqi-banu-safingi-94b36b302",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "Go",
-        "Laravel",
-        "PostgreSQL",
-        "MySQL",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Rifqi Banu Safingi",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Shivam Mahajan",
       "url": "https://shivammahajan.com",
       "listedTitle": "Software Engineer | Backend & Open Source",
@@ -45954,30 +45595,6 @@
       "status": "ok"
     },
     {
-      "name": "Gurveerpartap singh",
-      "url": "https://gurveer.vercel.app",
-      "listedTitle": "FullStack Developer | Intern",
-      "emails": [
-        "gurveerpartapsingh7595@gmail.com"
-      ],
-      "github": [
-        "https://github.com/gurveertas"
-      ],
-      "linkedin": "https://linkedin.com/in/gurveerdev",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Express",
-        "AWS",
-        "MongoDB",
-        "WordPress"
-      ],
-      "experience": null,
-      "title": "Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Sayed Anowar",
       "url": "https://sayedanowar.vercel.app",
       "listedTitle": "",
@@ -46008,8 +45625,326 @@
       "status": "ok"
     },
     {
+      "name": "Abhay Jadhav",
+      "url": "https://abhay.runs-on.dev",
+      "listedTitle": "Full Stack Developer | JavaScript | TypeScript | React | Next.js | Node.js | Python | FastAPI | AI Integration | Automation",
+      "emails": [
+        "abhayyy.dev@gmail.com"
+      ],
+      "github": [
+        "https://github.com/abhaynix"
+      ],
+      "linkedin": "https://www.linkedin.com/in/abhay-jadhav-56a623309",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Nuxt",
+        "TypeScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Express",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Tailwind",
+        "React Native"
+      ],
+      "experience": null,
+      "title": "Abhay Jadhav — Full-Stack Developer in Pune, India",
+      "location": "Maharashtra, India, showcasing web applications, AI integrations, and Linux VPS infrastructure",
+      "status": "ok"
+    },
+    {
+      "name": "Akshay Sarode",
+      "url": "https://akshaysarode.com",
+      "listedTitle": "Creative Technologist | Interactive 3D & Robotics",
+      "emails": [],
+      "github": [
+        "https://github.com/axysar"
+      ],
+      "linkedin": "https://www.linkedin.com/in/akshay-sarode",
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Akshay Sarode | Creative Technologist",
+      "location": "brief to asset set",
+      "status": "ok"
+    },
+    {
+      "name": "Aryan Maurya",
+      "url": "https://portfolio.amsrworld.com",
+      "listedTitle": "Full Stack Developer & Hacker",
+      "emails": [
+        "devel@kali.org"
+      ],
+      "github": [
+        "https://github.com/Aryan0-1Maurya"
+      ],
+      "linkedin": "https://www.linkedin.com/in/aryan-maurya-692047253",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Angular",
+        "Svelte",
+        "Next.js",
+        "Nuxt",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Java",
+        "Ruby",
+        "PHP",
+        "Kotlin",
+        "Node.js",
+        "Express",
+        "Laravel",
+        "AWS"
+      ],
+      "experience": null,
+      "title": "Aryan Maurya — Full Stack Developer &amp; Ethical Hacker | Portfolio",
+      "location": "Gorakhpur, Uttar Pradesh, India",
+      "status": "ok"
+    },
+    {
+      "name": "Ayush Verma",
+      "url": "https://ayush.ca",
+      "listedTitle": "Site Reliability & Cloud Infrastructure Engineer | AWS • Azure • Terraform • Kubernetes",
+      "emails": [],
+      "github": [
+        "https://github.com/Ayushverma8"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ayushverma8",
+      "twitter": null,
+      "stack": [
+        "Python",
+        "Docker"
+      ],
+      "experience": null,
+      "title": "Ayush Verma · Infrastructure & DevOps Engineer, Toronto",
+      "location": "the first thaw to the first snow I",
+      "status": "ok"
+    },
+    {
+      "name": "Deepak Chauhan",
+      "url": "https://deepak-chauhan-portfolio-flax.vercel.app",
+      "listedTitle": "Full Stack Developer | React, Next.js & MERN",
+      "emails": [
+        "ideepakchauhann9@gmail.com",
+        "alex@company.com"
+      ],
+      "github": [
+        "https://github.com/Dissu33"
+      ],
+      "linkedin": "https://www.linkedin.com/in/deepakchauhan-dc",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "AWS",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Deepak Chauhan | Full Stack Developer &amp; Software Engineer",
+      "location": "Chandigarh, working at Kindlebit IT Solutions in Mohali, specializing in React, Next",
+      "status": "ok"
+    },
+    {
+      "name": "Gurveerpartap Singh",
+      "url": "https://gurveer.vercel.app?utm_source=github",
+      "listedTitle": "Full Stack Developer | Intern",
+      "emails": [
+        "gurveerpartapsingh7595@gmail.com"
+      ],
+      "github": [
+        "https://github.com/gurveertas"
+      ],
+      "linkedin": "https://linkedin.com/in/gurveerdev",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Express",
+        "AWS",
+        "MongoDB",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Harsh Kumar Tiwari",
+      "url": "https://portfolio-geld-zuersts-projects.vercel.app",
+      "listedTitle": "Full Stack Developer | AI Enthusiast",
+      "emails": [
+        "harsh.tiwari7112@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Geld-zuerst"
+      ],
+      "linkedin": "https://www.linkedin.com/in/harshkumartiwari7112",
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Python",
+        "Django"
+      ],
+      "experience": null,
+      "title": "Harsh Tiwari — Builder &amp; Learner",
+      "location": "the ground up",
+      "status": "ok"
+    },
+    {
+      "name": "Merdekiyos Tasew",
+      "url": "https://merdekiyos-tasew-portofolio.vercel.app",
+      "listedTitle": "Full Stack & Software Engineer | C#, Next.js, Flutter, TypeScript",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Merdekiyos Tasew | Full-Stack &amp; Software Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Mike",
+      "url": "https://mikegrid.com",
+      "listedTitle": "Independent Product Developer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": "https://x.com/mikegrid",
+      "stack": [
+        "Go"
+      ],
+      "experience": null,
+      "title": "Mike: building products in public | MIKEGRID",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "PRAS Samin",
+      "url": "https://pras.me",
+      "listedTitle": "Software Engineer | Full Stack Developer",
+      "emails": [
+        "prassamin@gmail.com"
+      ],
+      "github": [
+        "https://github.com/prassamin",
+        "https://github.com/PRASSamin",
+        "https://github.com/redenv-labs"
+      ],
+      "linkedin": null,
+      "twitter": "https://x.com/prassami",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "PostgreSQL",
+        "Redis",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Home | PRAS",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Rifqi Banu Safingi",
+      "url": "https://rifqibanusafingi.vercel.app",
+      "listedTitle": "Software Developer | Game Developer",
+      "emails": [
+        "rifqibanusafingi11@gmail.com"
+      ],
+      "github": [
+        "https://github.com/rifqi011"
+      ],
+      "linkedin": "https://www.linkedin.com/in/rifqi-banu-safingi-94b36b302",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Go",
+        "Laravel",
+        "PostgreSQL",
+        "MySQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Rifqi Banu Safingi",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Rohit Fernantez",
+      "url": "https://www.rfernz.biz",
+      "listedTitle": "AI ML Developer | Founder | Designer",
+      "emails": [
+        "profrohitferns@gmail.com"
+      ],
+      "github": [
+        "https://github.com/likhins",
+        "https://github.com/roohiiiit"
+      ],
+      "linkedin": "https://www.linkedin.com/in/rohitfernantez",
+      "twitter": null,
+      "stack": [
+        "Python",
+        "GCP",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Rohit Fernantez — RFernz",
+      "location": "scratch",
+      "status": "ok"
+    },
+    {
+      "name": "Sadat Riyad",
+      "url": "https://sadatriyad.com",
+      "listedTitle": "Software Engineer",
+      "emails": [
+        "sadatriyad.dev@gmail.com"
+      ],
+      "github": [
+        "https://github.com/SadatRiyad"
+      ],
+      "linkedin": "https://linkedin.com/in/sadatriyad",
+      "twitter": "https://x.com/SadatRiyad_dev",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Tailwind",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Developer / Software Engineer",
+      "location": "Google Maps searches, with a Chrome extension, dashboard, and Stripe billing",
+      "status": "ok"
+    },
+    {
       "name": "Steve Odumbe",
-      "url": "https://www.steveodumbe.works/",
+      "url": "https://www.steveodumbe.works",
       "listedTitle": "Software Developer | Communication, Design & Digital Systems",
       "emails": [],
       "github": [
