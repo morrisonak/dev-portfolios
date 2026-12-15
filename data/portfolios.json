@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-14T03:12:36.375Z",
-    "total": 2143,
-    "successful": 1838,
+    "scrapedAt": "2026-12-15T00:29:16.252Z",
+    "total": 2147,
+    "successful": 1842,
     "failed": 305,
-    "withEmail": 929,
-    "withGithub": 1247,
-    "withStack": 1523,
-    "withLinkedin": 1137,
-    "withTwitter": 495
+    "withEmail": 930,
+    "withGithub": 1249,
+    "withStack": 1527,
+    "withLinkedin": 1139,
+    "withTwitter": 496
   },
   "portfolios": [
     {
@@ -45959,6 +45959,99 @@
       "experience": null,
       "title": "Steve Odumbe | Communication, Design &amp; Development",
       "location": "the practice",
+      "status": "ok"
+    },
+    {
+      "name": "Muhammad Usman Shafaqat",
+      "url": "https://usmancodes.netlify.app",
+      "listedTitle": "Full-Stack & AI Engineer",
+      "emails": [
+        "m.usmanshafaqat@gmail.com"
+      ],
+      "github": [
+        "https://github.com/usmanships"
+      ],
+      "linkedin": "https://www.linkedin.com/in/usmanshafaqat",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Angular",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Ruby",
+        "PHP",
+        "Node.js",
+        "Express",
+        "Django",
+        "Rails",
+        "AWS",
+        "Azure",
+        "Docker",
+        "Kubernetes",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "experience": null,
+      "title": "Muhammad Usman | Full-Stack & AI/ML Engineer (RAG, LLMs)",
+      "location": "AI backends to polished React frontends, with real deployments serving thousands of users",
+      "status": "ok"
+    },
+    {
+      "name": "Redoyanul Haque",
+      "url": "https://red1-for-hek.vercel.app/",
+      "listedTitle": "Full Stack Developer | AI Engineer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "JavaScript",
+        "Python"
+      ],
+      "experience": null,
+      "title": "Redoyanul Haque - AI Developer | Python Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Tarek Alam Bhuiyan",
+      "url": "https://tarek-dev.vercel.app",
+      "listedTitle": "Software Engineer | AI-Native Full-Stack Developer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "JavaScript"
+      ],
+      "experience": null,
+      "title": "Tarek Alam Bhuiyan — Software Engineer",
+      "location": "Dhaka",
+      "status": "ok"
+    },
+    {
+      "name": "Yogesh K",
+      "url": "http://ygsh.me/",
+      "listedTitle": "Software Developer | DevOps",
+      "emails": [],
+      "github": [
+        "https://github.com/yogeshk005"
+      ],
+      "linkedin": "https://www.linkedin.com/in/yogeshk005",
+      "twitter": "https://x.com/yogesh__kalki",
+      "stack": [
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "experience": null,
+      "title": "Yogesh K | Software Engineer",
+      "location": "full stack web applications to AI powered systems, using technologies like React, Python, FastAPI, a",
       "status": "ok"
     }
   ]
