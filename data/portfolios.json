@@ -1,12 +1,12 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-15T00:29:16.252Z",
-    "total": 2147,
-    "successful": 1842,
+    "scrapedAt": "2026-12-16T01:53:27.021Z",
+    "total": 2148,
+    "successful": 1843,
     "failed": 305,
-    "withEmail": 930,
+    "withEmail": 931,
     "withGithub": 1249,
-    "withStack": 1527,
+    "withStack": 1528,
     "withLinkedin": 1139,
     "withTwitter": 496
   },
@@ -17638,28 +17638,6 @@
       "experience": "18+ years",
       "title": "Mohit Shrivastava | Senior Full-Stack Engineer | Next.js &amp; Performance Specialist",
       "location": "Kuala Lumpur",
-      "status": "ok"
-    },
-    {
-      "name": "Moteeullah Azmi",
-      "url": "https://moteeullahazmi.com",
-      "listedTitle": "Full Stack Developer & Freelancer",
-      "emails": [],
-      "github": [
-        "https://github.com/moteeullahazmi"
-      ],
-      "linkedin": "https://linkedin.com/in/moteeullahazmi",
-      "twitter": "https://x.com/moteeullahazmi",
-      "stack": [
-        "React",
-        "Next.js",
-        "Node.js",
-        "MongoDB",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Moteeullah Azmi | Full Stack Developer",
-      "location": null,
       "status": "ok"
     },
     {
@@ -46052,6 +46030,49 @@
       "experience": null,
       "title": "Yogesh K | Software Engineer",
       "location": "full stack web applications to AI powered systems, using technologies like React, Python, FastAPI, a",
+      "status": "ok"
+    },
+    {
+      "name": "Kunal Lokhande",
+      "url": "https://kunallokhande.vercel.app",
+      "listedTitle": "React Native, web3 & MERN Stack",
+      "emails": [],
+      "github": [
+        "https://github.com/LinuxKunaL"
+      ],
+      "linkedin": "https://www.linkedin.com/in/kunal-lokhande-28660726b",
+      "twitter": "https://x.com/kunal_linux",
+      "stack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Tailwind",
+        "React Native"
+      ],
+      "experience": "3+ years",
+      "title": "Kunal Lokhande — Freelance Full-Stack Developer | MERN, React Native &\n      Web3 | Pune, India",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Moshiur Rahman",
+      "url": "https://moshiurr.framer.website/",
+      "listedTitle": "Mobile App Developer, Backend Software Engineer\n- [Moteeullah Azmi",
+      "emails": [
+        "mr.moshiurr007@gmail.com"
+      ],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React"
+      ],
+      "experience": null,
+      "title": "Moshiur Rahman",
+      "location": null,
       "status": "ok"
     }
   ]
