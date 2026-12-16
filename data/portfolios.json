@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-16T01:53:27.021Z",
-    "total": 2148,
-    "successful": 1843,
+    "scrapedAt": "2026-12-16T23:44:40.770Z",
+    "total": 2150,
+    "successful": 1845,
     "failed": 305,
-    "withEmail": 931,
-    "withGithub": 1249,
-    "withStack": 1528,
-    "withLinkedin": 1139,
-    "withTwitter": 496
+    "withEmail": 932,
+    "withGithub": 1250,
+    "withStack": 1530,
+    "withLinkedin": 1140,
+    "withTwitter": 497
   },
   "portfolios": [
     {
@@ -46073,6 +46073,51 @@
       "experience": null,
       "title": "Moshiur Rahman",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Anand Pandey",
+      "url": "https://anandpandey.me",
+      "listedTitle": "Software Engineer | Full-Stack & GenAI",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "JavaScript"
+      ],
+      "experience": null,
+      "title": "Anand Pandey - Portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Egor Galiy",
+      "url": "https://egor.digital",
+      "listedTitle": "Design Engineer | Three.js, WebGL",
+      "emails": [
+        "egor@egor.digital"
+      ],
+      "github": [
+        "https://github.com/Egaliy"
+      ],
+      "linkedin": "https://www.linkedin.com/in/galiy",
+      "twitter": "https://x.com/galiy_egor",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Swift",
+        "Kotlin",
+        "Node.js",
+        "Spring",
+        "Figma"
+      ],
+      "experience": "8+ years",
+      "title": "Egor Galiy — Design Engineer · WebGL, AI &amp; Web Design",
+      "location": "a single prompt",
       "status": "ok"
     }
   ]
