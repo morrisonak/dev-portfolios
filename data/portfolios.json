@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-16T23:44:40.770Z",
-    "total": 2150,
-    "successful": 1845,
+    "scrapedAt": "2026-12-17T21:45:52.752Z",
+    "total": 2152,
+    "successful": 1847,
     "failed": 305,
-    "withEmail": 932,
-    "withGithub": 1250,
-    "withStack": 1530,
-    "withLinkedin": 1140,
-    "withTwitter": 497
+    "withEmail": 933,
+    "withGithub": 1251,
+    "withStack": 1531,
+    "withLinkedin": 1141,
+    "withTwitter": 498
   },
   "portfolios": [
     {
@@ -46118,6 +46118,43 @@
       "experience": "8+ years",
       "title": "Egor Galiy — Design Engineer · WebGL, AI &amp; Web Design",
       "location": "a single prompt",
+      "status": "ok"
+    },
+    {
+      "name": "Dhruv Suthar",
+      "url": "https://dhrv.pw/",
+      "listedTitle": "Design Engineer | Interactive Interfaces and Developer Tools",
+      "emails": [
+        "hello@dhrv.pw"
+      ],
+      "github": [
+        "https://github.com/0xdhrv",
+        "https://github.com/raycast"
+      ],
+      "linkedin": "https://www.linkedin.com/in/0xdhrv",
+      "twitter": "https://x.com/0xdhrv",
+      "stack": [
+        "Astro",
+        "TypeScript",
+        "Spring"
+      ],
+      "experience": null,
+      "title": "Dhruv Suthar | Design Engineer in Ahmedabad, India | dhrv.pw",
+      "location": "Ahmedabad, India",
+      "status": "ok"
+    },
+    {
+      "name": "Vignesh T",
+      "url": "https://vignesht.pages.dev/",
+      "listedTitle": "AI & Software Dev | Artificial Intelligence & Full-Stack Engineering",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Vignesh T",
+      "location": null,
       "status": "ok"
     }
   ]
