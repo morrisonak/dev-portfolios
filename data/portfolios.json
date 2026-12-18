@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-17T21:45:52.752Z",
-    "total": 2152,
-    "successful": 1847,
+    "scrapedAt": "2026-12-18T11:58:00.090Z",
+    "total": 2154,
+    "successful": 1849,
     "failed": 305,
-    "withEmail": 933,
-    "withGithub": 1251,
-    "withStack": 1531,
-    "withLinkedin": 1141,
-    "withTwitter": 498
+    "withEmail": 935,
+    "withGithub": 1253,
+    "withStack": 1533,
+    "withLinkedin": 1143,
+    "withTwitter": 499
   },
   "portfolios": [
     {
@@ -46155,6 +46155,56 @@
       "experience": null,
       "title": "Vignesh T",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Ahmad Albarqawi",
+      "url": "https://ahmadai.com",
+      "listedTitle": "CTO & Co-Founder | AI Engineer, MCP & Multi-Agent Systems",
+      "emails": [
+        "barqawicloud@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Barqawiz",
+        "https://github.com/intelligentnode"
+      ],
+      "linkedin": "https://www.linkedin.com/in/barqawi",
+      "twitter": null,
+      "stack": [
+        "JavaScript"
+      ],
+      "experience": null,
+      "title": "Ahmad Albarqawi · Make Your App AI-First for ChatGPT &amp; Claude | MCP Consultant &amp; UIUC M.C.S.",
+      "location": "SEO to Agent Optimization",
+      "status": "ok"
+    },
+    {
+      "name": "Wajid Ali",
+      "url": "https://www.devwajidpro.com",
+      "listedTitle": "Full Stack Developer | React, Next.js, TypeScript, Node.js",
+      "emails": [
+        "devwajidpro@gmail.com"
+      ],
+      "github": [
+        "https://github.com/devwajidpro"
+      ],
+      "linkedin": "https://linkedin.com/in/devwajidpro",
+      "twitter": "https://x.com/devwajidpro",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Go",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Wajid Ali | Full Stack Developer | devwajidpro",
+      "location": "experienced developers, and keep growing alongside my studies",
       "status": "ok"
     }
   ]
