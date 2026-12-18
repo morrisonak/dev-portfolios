@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-18T11:58:00.090Z",
+    "scrapedAt": "2026-12-18T21:34:33.006Z",
     "total": 2154,
     "successful": 1849,
     "failed": 305,
     "withEmail": 935,
     "withGithub": 1253,
     "withStack": 1533,
-    "withLinkedin": 1143,
+    "withLinkedin": 1144,
     "withTwitter": 499
   },
   "portfolios": [
@@ -22500,37 +22500,6 @@
       "stack": [],
       "experience": null,
       "title": "Ryan Burgess Photography",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Ryan Chen",
-      "url": "https://ryanyychen.github.io/portfolio",
-      "listedTitle": "Student",
-      "emails": [
-        "yuyou.chen@usc.edu",
-        "ryan.yychen@gmail.com"
-      ],
-      "github": [
-        "https://github.com/ryanyychen",
-        "https://github.com/HKN-UCSD"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "Svelte",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Django",
-        "AWS",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Ryan Chen | Software Engineer &amp; MSCS Student at USC",
       "location": null,
       "status": "ok"
     },
@@ -46205,6 +46174,41 @@
       "experience": null,
       "title": "Wajid Ali | Full Stack Developer | devwajidpro",
       "location": "experienced developers, and keep growing alongside my studies",
+      "status": "ok"
+    },
+    {
+      "name": "Ryan Chen",
+      "url": "https://uuchen.dev",
+      "listedTitle": "Student",
+      "emails": [
+        "yuyou.chen@usc.edu",
+        "ryan.yychen@gmail.com"
+      ],
+      "github": [
+        "https://github.com/ryanyychen",
+        "https://github.com/ryanyychen-home",
+        "https://github.com/HKN-UCSD"
+      ],
+      "linkedin": "https://www.linkedin.com/in/yuyouchen",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Svelte",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Java",
+        "Node.js",
+        "Django",
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Yu You Chen (Ryan Chen) | Software Engineer &amp; USC MSCS",
+      "location": "code to production with GCP, Kubernetes, Terraform, and GitOps",
       "status": "ok"
     }
   ]
