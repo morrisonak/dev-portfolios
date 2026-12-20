@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-18T21:34:33.006Z",
-    "total": 2154,
-    "successful": 1849,
+    "scrapedAt": "2026-12-20T21:04:35.732Z",
+    "total": 2156,
+    "successful": 1851,
     "failed": 305,
-    "withEmail": 935,
-    "withGithub": 1253,
-    "withStack": 1533,
-    "withLinkedin": 1144,
-    "withTwitter": 499
+    "withEmail": 936,
+    "withGithub": 1255,
+    "withStack": 1535,
+    "withLinkedin": 1145,
+    "withTwitter": 500
   },
   "portfolios": [
     {
@@ -46209,6 +46209,45 @@
       "experience": null,
       "title": "Yu You Chen (Ryan Chen) | Software Engineer &amp; USC MSCS",
       "location": "code to production with GCP, Kubernetes, Terraform, and GitOps",
+      "status": "ok"
+    },
+    {
+      "name": "Lena Schaefer",
+      "url": "https://lenaschaefer.me",
+      "listedTitle": "Operator | Builds AI tools and agents",
+      "emails": [],
+      "github": [
+        "https://github.com/Berlena"
+      ],
+      "linkedin": "https://www.linkedin.com/in/lena-sc",
+      "twitter": "https://x.com/onlenasmind",
+      "stack": [
+        "Python",
+        "Go"
+      ],
+      "experience": null,
+      "title": "Lena Schaefer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Min",
+      "url": "https://tuanminh.dev",
+      "listedTitle": "Software Engineer",
+      "emails": [
+        "tuanminh.nguyen.work@gmail.com"
+      ],
+      "github": [
+        "https://github.com/ntm204"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "Astro"
+      ],
+      "experience": null,
+      "title": "Tuan Minh",
+      "location": null,
       "status": "ok"
     }
   ]
