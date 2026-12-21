@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-20T21:04:35.732Z",
-    "total": 2156,
-    "successful": 1851,
-    "failed": 305,
-    "withEmail": 936,
-    "withGithub": 1255,
-    "withStack": 1535,
-    "withLinkedin": 1145,
-    "withTwitter": 500
+    "scrapedAt": "2026-12-21T03:55:30.079Z",
+    "total": 2146,
+    "successful": 1842,
+    "failed": 304,
+    "withEmail": 932,
+    "withGithub": 1251,
+    "withStack": 1529,
+    "withLinkedin": 1142,
+    "withTwitter": 499
   },
   "portfolios": [
     {
@@ -1407,34 +1407,6 @@
       "experience": null,
       "title": "Aditya Chaudhary | SDE",
       "location": "an external API, handling errors, and dynamically displaying information on a webpage",
-      "status": "ok"
-    },
-    {
-      "name": "Aditya Domle",
-      "url": "https://adittya.site",
-      "listedTitle": "Software Developer | Freelancer",
-      "emails": [
-        "adityadomle14@gmail.com"
-      ],
-      "github": [
-        "https://github.com/adityadomle"
-      ],
-      "linkedin": "https://www.linkedin.com/in/adityadomle",
-      "twitter": "https://x.com/env_aditya",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "Docker",
-        "MongoDB",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Aditya Domle | Full-Stack Web Developer &amp; DevOps Enthusiast | Next.js, React, Node.js",
-      "location": null,
       "status": "ok"
     },
     {
@@ -14570,20 +14542,6 @@
       "status": "ok"
     },
     {
-      "name": "Kushwinth Kumar",
-      "url": "https://iamkushwidev.vercel.app",
-      "listedTitle": "",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Kushwinth Kumar Portfolio | Web Developer",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Kyle Smith",
       "url": "https://yskkyle.com",
       "listedTitle": "",
@@ -22060,24 +22018,6 @@
       "status": "ok"
     },
     {
-      "name": "Rituparna Warwatkar",
-      "url": "https://rituparnawarwatkar.com",
-      "listedTitle": "Sde@Aws Ec2, Berlin",
-      "emails": [],
-      "github": [
-        "https://github.com/rituparna-ui"
-      ],
-      "linkedin": "https://linkedin.com/in/rituparna-warwatkar",
-      "twitter": null,
-      "stack": [
-        ".NET"
-      ],
-      "experience": null,
-      "title": "Rituparna Warwatkar | Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Rizan Bhandari",
       "url": "https://acchyut.com.np",
       "listedTitle": "Researcher & Full Stack Developer",
@@ -22520,24 +22460,6 @@
       "experience": "10+ years",
       "title": "Ryan Fitton",
       "location": "the United Kingdom",
-      "status": "ok"
-    },
-    {
-      "name": "Ryan Maclean",
-      "url": "http://ryanmaclean.com",
-      "listedTitle": "",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        "PHP",
-        "WordPress"
-      ],
-      "experience": null,
-      "title": "Ryan MacLean Photography: Vancouver Based Photographer",
-      "location": null,
       "status": "ok"
     },
     {
@@ -25873,37 +25795,6 @@
       "status": "ok"
     },
     {
-      "name": "Glen Elric Fernandes",
-      "url": "https://www.glenelric.space",
-      "listedTitle": "Full Stack SDE| Data Science Researcher| Student",
-      "emails": [
-        "glenelricfernandes@gmail.com"
-      ],
-      "github": [
-        "https://github.com/GlenElric",
-        "https://github.com/0x5h31d0n",
-        "https://github.com/jeswin2003lobo"
-      ],
-      "linkedin": "https://linkedin.com/in/glen-elric-fernandes",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Flask",
-        "GCP",
-        "Docker",
-        "MySQL",
-        "Tailwind"
-      ],
-      "experience": null,
-      "title": "Glen Elric — Data Science Engineer",
-      "location": "Mangaluru, India",
-      "status": "ok"
-    },
-    {
       "name": "Om Takale",
       "url": "https://omtakale.vercel.app",
       "listedTitle": "",
@@ -29046,20 +28937,6 @@
       "status": "ok"
     },
     {
-      "name": "Daven Alajid",
-      "url": "https://www.garlicbread.space",
-      "listedTitle": "Web & Mobile Developer | Laravel | React | TypeScript | Flutter",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Dev | Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Gabriel Maggioni",
       "url": "https://maggioni.dev",
       "listedTitle": "Programmer as a hobby - enjoys Linux, Blender, and GameDev.",
@@ -31596,13 +31473,6 @@
       "status": "ok"
     },
     {
-      "name": "Ameya Ramteke",
-      "url": "https://ameyajarvis.qzz.io",
-      "listedTitle": "AI & DS Student",
-      "status": "error",
-      "error": "fetch failed"
-    },
-    {
       "name": "Shivy Patel",
       "url": "https://shivypatel.com",
       "listedTitle": "Full Stack Developer",
@@ -33863,25 +33733,6 @@
       "status": "ok"
     },
     {
-      "name": "Abdalla Elradi",
-      "url": "https://aelradi.engineer",
-      "listedTitle": "AI Automation Engineer",
-      "emails": [
-        "abdallaelsiddig.m@gmail.com"
-      ],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        "Python"
-      ],
-      "experience": null,
-      "title": "Abdalla Elsiddig | AI &amp; Robotics Engineer",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Anubhav Singh",
       "url": "https://mylivecv.com/mylivecv/pf-anubhav",
       "listedTitle": "Fullstack Developer",
@@ -35159,20 +35010,6 @@
       "stack": [],
       "experience": null,
       "title": "Sovereign Architect | Alishba Iqbal",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Navdeep Singh",
-      "url": "https://navdeep.site",
-      "listedTitle": "Full Stack Dev | Student at NITJ",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "navdeep.site - Navdeep Singh",
       "location": null,
       "status": "ok"
     },
@@ -41765,32 +41602,6 @@
       "status": "ok"
     },
     {
-      "name": "Aali WordPress",
-      "url": "https://ali-wordpress-developer.com",
-      "listedTitle": "WordPress WooCommerce Developer",
-      "emails": [
-        "info@gigsix.com"
-      ],
-      "github": [
-        "https://github.com/alisaleem252"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "JavaScript",
-        "Go",
-        "PHP",
-        "MySQL",
-        ".NET",
-        "WordPress"
-      ],
-      "experience": "10+ years",
-      "title": "Ali Saleem — Custom WordPress &amp; WooCommerce Developer",
-      "location": "scratch with clean, documented, and maintainable code",
-      "status": "ok"
-    },
-    {
       "name": "Joseph Thomas Mansilla",
       "url": "https://josephmansilla.github.io/portfolio/",
       "listedTitle": "System Design Engineer | Systems Engineering",
@@ -45948,24 +45759,6 @@
       "status": "ok"
     },
     {
-      "name": "Redoyanul Haque",
-      "url": "https://red1-for-hek.vercel.app/",
-      "listedTitle": "Full Stack Developer | AI Engineer",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "JavaScript",
-        "Python"
-      ],
-      "experience": null,
-      "title": "Redoyanul Haque - AI Developer | Python Engineer",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Tarek Alam Bhuiyan",
       "url": "https://tarek-dev.vercel.app",
       "listedTitle": "Software Engineer | AI-Native Full-Stack Developer",
@@ -45979,26 +45772,6 @@
       "experience": null,
       "title": "Tarek Alam Bhuiyan — Software Engineer",
       "location": "Dhaka",
-      "status": "ok"
-    },
-    {
-      "name": "Yogesh K",
-      "url": "http://ygsh.me/",
-      "listedTitle": "Software Developer | DevOps",
-      "emails": [],
-      "github": [
-        "https://github.com/yogeshk005"
-      ],
-      "linkedin": "https://www.linkedin.com/in/yogeshk005",
-      "twitter": "https://x.com/yogesh__kalki",
-      "stack": [
-        "React",
-        "Python",
-        "AWS"
-      ],
-      "experience": null,
-      "title": "Yogesh K | Software Engineer",
-      "location": "full stack web applications to AI powered systems, using technologies like React, Python, FastAPI, a",
       "status": "ok"
     },
     {
@@ -46023,24 +45796,6 @@
       ],
       "experience": "3+ years",
       "title": "Kunal Lokhande — Freelance Full-Stack Developer | MERN, React Native &\n      Web3 | Pune, India",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Moshiur Rahman",
-      "url": "https://moshiurr.framer.website/",
-      "listedTitle": "Mobile App Developer, Backend Software Engineer\n- [Moteeullah Azmi",
-      "emails": [
-        "mr.moshiurr007@gmail.com"
-      ],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React"
-      ],
-      "experience": null,
-      "title": "Moshiur Rahman",
       "location": null,
       "status": "ok"
     },
@@ -46087,43 +45842,6 @@
       "experience": "8+ years",
       "title": "Egor Galiy — Design Engineer · WebGL, AI &amp; Web Design",
       "location": "a single prompt",
-      "status": "ok"
-    },
-    {
-      "name": "Dhruv Suthar",
-      "url": "https://dhrv.pw/",
-      "listedTitle": "Design Engineer | Interactive Interfaces and Developer Tools",
-      "emails": [
-        "hello@dhrv.pw"
-      ],
-      "github": [
-        "https://github.com/0xdhrv",
-        "https://github.com/raycast"
-      ],
-      "linkedin": "https://www.linkedin.com/in/0xdhrv",
-      "twitter": "https://x.com/0xdhrv",
-      "stack": [
-        "Astro",
-        "TypeScript",
-        "Spring"
-      ],
-      "experience": null,
-      "title": "Dhruv Suthar | Design Engineer in Ahmedabad, India | dhrv.pw",
-      "location": "Ahmedabad, India",
-      "status": "ok"
-    },
-    {
-      "name": "Vignesh T",
-      "url": "https://vignesht.pages.dev/",
-      "listedTitle": "AI & Software Dev | Artificial Intelligence & Full-Stack Engineering",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Vignesh T",
-      "location": null,
       "status": "ok"
     },
     {
@@ -46248,6 +45966,99 @@
       "experience": null,
       "title": "Tuan Minh",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Dhruv Suthar",
+      "url": "https://dhrv.pw",
+      "listedTitle": "Design Engineer | Interactive Interfaces and Developer Tools",
+      "emails": [
+        "hello@dhrv.pw"
+      ],
+      "github": [
+        "https://github.com/0xdhrv",
+        "https://github.com/raycast"
+      ],
+      "linkedin": "https://www.linkedin.com/in/0xdhrv",
+      "twitter": "https://x.com/0xdhrv",
+      "stack": [
+        "Astro",
+        "TypeScript",
+        "Spring"
+      ],
+      "experience": null,
+      "title": "Dhruv Suthar | Design Engineer in Ahmedabad, India | dhrv.pw",
+      "location": "Ahmedabad, India",
+      "status": "ok"
+    },
+    {
+      "name": "Moshiur Rahman",
+      "url": "https://moshiurr.framer.website",
+      "listedTitle": "Mobile App Developer, Backend Software Engineer\n- [Moteeullah Azmi",
+      "emails": [
+        "mr.moshiurr007@gmail.com"
+      ],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React"
+      ],
+      "experience": null,
+      "title": "Moshiur Rahman",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Redoyanul Haque",
+      "url": "https://red1-for-hek.vercel.app",
+      "listedTitle": "Full Stack Developer | AI Engineer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "JavaScript",
+        "Python"
+      ],
+      "experience": null,
+      "title": "Redoyanul Haque - AI Developer | Python Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Vignesh T",
+      "url": "https://vignesht.pages.dev",
+      "listedTitle": "AI & Software Dev | Artificial Intelligence & Full Stack Engineering",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Vignesh T",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Yogesh K",
+      "url": "http://ygsh.me",
+      "listedTitle": "Software Developer | DevOps",
+      "emails": [],
+      "github": [
+        "https://github.com/yogeshk005"
+      ],
+      "linkedin": "https://www.linkedin.com/in/yogeshk005",
+      "twitter": "https://x.com/yogesh__kalki",
+      "stack": [
+        "React",
+        "Python",
+        "AWS"
+      ],
+      "experience": null,
+      "title": "Yogesh K | Software Engineer",
+      "location": "full stack web applications to AI powered systems, using technologies like React, Python, FastAPI, a",
       "status": "ok"
     }
   ]
