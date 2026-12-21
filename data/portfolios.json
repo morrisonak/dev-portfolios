@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-21T03:55:30.079Z",
-    "total": 2146,
-    "successful": 1842,
+    "scrapedAt": "2026-12-21T14:12:42.135Z",
+    "total": 2148,
+    "successful": 1844,
     "failed": 304,
-    "withEmail": 932,
-    "withGithub": 1251,
-    "withStack": 1529,
-    "withLinkedin": 1142,
+    "withEmail": 933,
+    "withGithub": 1252,
+    "withStack": 1530,
+    "withLinkedin": 1143,
     "withTwitter": 499
   },
   "portfolios": [
@@ -46059,6 +46059,50 @@
       "experience": null,
       "title": "Yogesh K | Software Engineer",
       "location": "full stack web applications to AI powered systems, using technologies like React, Python, FastAPI, a",
+      "status": "ok"
+    },
+    {
+      "name": "Sahil Arora",
+      "url": "https://sahil-arora-76.github.io/sahil",
+      "listedTitle": "Full Stack Engineer | AI Chatbots, Voice Agents & LLM Backends",
+      "emails": [
+        "sahildev7162@gmail.com"
+      ],
+      "github": [
+        "https://github.com/sahil-arora-76"
+      ],
+      "linkedin": "https://www.linkedin.com/in/sahil-arora-b85a88290",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Python",
+        "Node.js",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "GraphQL",
+        "React Native"
+      ],
+      "experience": null,
+      "title": "Sahil Arora — AI chatbots, voice agents & LLM backends",
+      "location": "the database schema to the last pixel",
+      "status": "ok"
+    },
+    {
+      "name": "Sakshi Patel",
+      "url": "https://myportfolio-six-inky-10.vercel.app",
+      "listedTitle": "Full Stack Developer | Typescript, flutter & Ui/Ux",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Sakshi Patel — Developer",
+      "location": null,
       "status": "ok"
     }
   ]
