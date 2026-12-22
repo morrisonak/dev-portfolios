@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-22T00:01:55.485Z",
-    "total": 2151,
-    "successful": 1847,
+    "scrapedAt": "2026-12-22T13:28:31.438Z",
+    "total": 2153,
+    "successful": 1849,
     "failed": 304,
-    "withEmail": 935,
-    "withGithub": 1255,
-    "withStack": 1532,
-    "withLinkedin": 1144,
+    "withEmail": 936,
+    "withGithub": 1257,
+    "withStack": 1534,
+    "withLinkedin": 1146,
     "withTwitter": 500
   },
   "portfolios": [
@@ -46183,6 +46183,67 @@
       "experience": null,
       "title": "Alsaf | Portfolio",
       "location": "my workbench",
+      "status": "ok"
+    },
+    {
+      "name": "Asif Alam",
+      "url": "https://asifalam.dev",
+      "listedTitle": "Lead Engineer | Mobile, Web & Backend",
+      "emails": [],
+      "github": [
+        "https://github.com/Asif-Alam1"
+      ],
+      "linkedin": "https://www.linkedin.com/in/asif-alam-talukder",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Tailwind",
+        "React Native"
+      ],
+      "experience": null,
+      "title": "Asif Alam · Lead Software Engineer in Beirut, Lebanon",
+      "location": "this lens",
+      "status": "ok"
+    },
+    {
+      "name": "Vividh Yadav",
+      "url": "https://vividhdesign.github.io",
+      "listedTitle": "AI & ML Developer | Vector Search & Open Source",
+      "emails": [
+        "vividh2004@gmail.com"
+      ],
+      "github": [
+        "https://github.com/VividhDesign",
+        "https://github.com/unum-cloud",
+        "https://github.com/pandas-dev",
+        "https://github.com/sktime",
+        "https://github.com/facebookresearch",
+        "https://github.com/MariaDB",
+        "https://github.com/django"
+      ],
+      "linkedin": "https://www.linkedin.com/in/vividh-yadav-866a44380",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Express",
+        "Django",
+        "AWS",
+        "Docker",
+        "MongoDB",
+        "Redis"
+      ],
+      "experience": null,
+      "title": "Vividh Yadav: AI and ML developer, vector search and open source",
+      "location": "NASA fire detections and forecast winds",
       "status": "ok"
     }
   ]
