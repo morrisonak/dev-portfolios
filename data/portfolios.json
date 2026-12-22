@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-21T14:12:42.135Z",
-    "total": 2148,
-    "successful": 1844,
+    "scrapedAt": "2026-12-22T00:01:55.485Z",
+    "total": 2151,
+    "successful": 1847,
     "failed": 304,
-    "withEmail": 933,
-    "withGithub": 1252,
-    "withStack": 1530,
-    "withLinkedin": 1143,
-    "withTwitter": 499
+    "withEmail": 935,
+    "withGithub": 1255,
+    "withStack": 1532,
+    "withLinkedin": 1144,
+    "withTwitter": 500
   },
   "portfolios": [
     {
@@ -46103,6 +46103,86 @@
       "experience": null,
       "title": "Sakshi Patel — Developer",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Shubhadip Bhowmik",
+      "url": "https://shubhadipbhowmik.in",
+      "listedTitle": "Software Developer | Product Builder",
+      "emails": [
+        "shubhadipbhowmikdev@gmail.com"
+      ],
+      "github": [
+        "https://github.com/subhadipbhowmik"
+      ],
+      "linkedin": "https://www.linkedin.com/in/shubhadip-bhowmik",
+      "twitter": "https://x.com/myselfshubhadip",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Go",
+        "Java",
+        "PHP",
+        "Kotlin",
+        "Node.js",
+        "Express",
+        "Docker",
+        "MongoDB",
+        "MySQL",
+        "Tailwind",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Shubhadip Bhowmik - Software Developer",
+      "location": "a large Stanford study",
+      "status": "ok"
+    },
+    {
+      "name": "Subhrajeet Biswas",
+      "url": "https://subhuitech.xyz",
+      "listedTitle": "Student Developer | Learning Full Stack Development",
+      "emails": [],
+      "github": [
+        "https://github.com/subh-ui"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Subhrajeet Biswas | Developer Portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Syed Mohd Alsaf",
+      "url": "https://syed-mohd-alsaf.vercel.app",
+      "listedTitle": "Computer Science Student | Aspiring Software Engineer",
+      "emails": [
+        "sayyedmohdalsaf06@gmail.com"
+      ],
+      "github": [
+        "https://github.com/sayyedmohdalsaf06-afk"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "Astro",
+        "TypeScript",
+        "Python",
+        "Go",
+        "Flask",
+        "AWS",
+        "Azure",
+        "Docker",
+        "PostgreSQL",
+        "Firebase"
+      ],
+      "experience": null,
+      "title": "Alsaf | Portfolio",
+      "location": "my workbench",
       "status": "ok"
     }
   ]
