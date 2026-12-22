@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-22T13:28:31.438Z",
-    "total": 2153,
-    "successful": 1849,
+    "scrapedAt": "2026-12-22T22:43:51.932Z",
+    "total": 2158,
+    "successful": 1854,
     "failed": 304,
-    "withEmail": 936,
-    "withGithub": 1257,
-    "withStack": 1534,
-    "withLinkedin": 1146,
-    "withTwitter": 500
+    "withEmail": 940,
+    "withGithub": 1262,
+    "withStack": 1539,
+    "withLinkedin": 1150,
+    "withTwitter": 503
   },
   "portfolios": [
     {
@@ -46244,6 +46244,175 @@
       "experience": null,
       "title": "Vividh Yadav: AI and ML developer, vector search and open source",
       "location": "NASA fire detections and forecast winds",
+      "status": "ok"
+    },
+    {
+      "name": "Ahmed Saad",
+      "url": "https://ahmedevsaad.com/en/",
+      "listedTitle": "Freelance WordPress & WooCommerce Developer",
+      "emails": [
+        "flags@2x.webp",
+        "globe@2x.webp",
+        "info@ahmedevsaad.com"
+      ],
+      "github": [
+        "https://github.com/ahmedevsaad"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ahmed-saad-ismail",
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Go",
+        "PHP",
+        ".NET",
+        "Figma",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Ahmed Saad | Freelance Web Designer: Websites &amp; Online Stores",
+      "location": "mobile",
+      "status": "ok"
+    },
+    {
+      "name": "Deep Rakesh",
+      "url": "https://deeprakesh.vercel.app",
+      "listedTitle": "Senior Software Engineer | Frontend React & Next.js | UI/UX Designer",
+      "emails": [
+        "deeptank09@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Deep0902"
+      ],
+      "linkedin": "https://www.linkedin.com/in/deeprakesh",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Angular",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Azure",
+        "Docker",
+        "MongoDB",
+        "Tailwind",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Deep Rakesh - Resume | Portfolio | Senior Software Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Egor Kalinin",
+      "url": "https://kalinin.ai",
+      "listedTitle": "Software Engineer | AI Infrastructure, Python",
+      "emails": [],
+      "github": [
+        "https://github.com/kalinin-egor",
+        "https://github.com/GPUniq",
+        "https://github.com/generext"
+      ],
+      "linkedin": null,
+      "twitter": "https://x.com/kalinin_ceo",
+      "stack": [
+        "JavaScript",
+        "Python",
+        "Go",
+        "Docker"
+      ],
+      "experience": null,
+      "title": "Egor Kalinin — Founder & CEO of GPUniq",
+      "location": "bots to GPUniq",
+      "status": "ok"
+    },
+    {
+      "name": "Ghoza Nada Iqbal",
+      "url": "https://godza.site",
+      "listedTitle": "Developer Relations | Smart Contract & Backend Engineer",
+      "emails": [
+        "ghoza60@gmail.com"
+      ],
+      "github": [
+        "https://github.com/ghozzza",
+        "https://github.com/Celo-Indonesia",
+        "https://github.com/DevWeb3Jogja",
+        "https://github.com/rifkyeasy",
+        "https://github.com/0xHelico",
+        "https://github.com/Lexirieru",
+        "https://github.com/danustaif",
+        "https://github.com/ahmadstiff",
+        "https://github.com/SenjaLend",
+        "https://github.com/riorblade",
+        "https://github.com/AdityaWisnuu",
+        "https://github.com/Simpuru-xyz",
+        "https://github.com/yeheskieltame",
+        "https://github.com/AlexMuhammad",
+        "https://github.com/azizrosyid",
+        "https://github.com/PuLend",
+        "https://github.com/FjrREPO",
+        "https://github.com/CholeeFi",
+        "https://github.com/StyLend",
+        "https://github.com/search",
+        "https://github.com/celo-org",
+        "https://github.com/BaaRai",
+        "https://github.com/x402-foundation",
+        "https://github.com/monad-xyz",
+        "https://github.com/naufalfzml",
+        "https://github.com/mferdinandr",
+        "https://github.com/dimasriat",
+        "https://github.com/SenjaLabs"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ghoza-nada-iqbal",
+      "twitter": "https://x.com/EspressoSys",
+      "stack": [
+        "Vue",
+        "Rust",
+        "Go",
+        "PHP",
+        "Laravel",
+        "Docker"
+      ],
+      "experience": null,
+      "title": "Ghoza Nada Iqbal, developer relations and smart contracts",
+      "location": "Indonesia, working in any timezone",
+      "status": "ok"
+    },
+    {
+      "name": "Vijay Goswami",
+      "url": "https://vijaygoswami.com",
+      "listedTitle": "Senior Full Stack Developer | Laravel, Next.js, React Native",
+      "emails": [
+        "hexpit@mastodon.social",
+        "vijaygoswami@attrixtech.com",
+        "you@company.com"
+      ],
+      "github": [
+        "https://github.com/developervijay7"
+      ],
+      "linkedin": "https://www.linkedin.com/in/hexpit",
+      "twitter": "https://www.x.com/developervijay7",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "PHP",
+        "Node.js",
+        "Laravel",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MySQL",
+        "Redis",
+        "Tailwind",
+        "React Native",
+        ".NET",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Vijay Goswami | Senior Full Stack Developer for Web, ERP and Apps",
+      "location": "one React Native codebase, with the backend and admin panel to run them",
       "status": "ok"
     }
   ]
