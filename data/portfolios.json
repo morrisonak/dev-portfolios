@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-22T22:43:51.932Z",
-    "total": 2158,
-    "successful": 1854,
+    "scrapedAt": "2026-12-23T13:04:32.935Z",
+    "total": 2161,
+    "successful": 1857,
     "failed": 304,
-    "withEmail": 940,
-    "withGithub": 1262,
-    "withStack": 1539,
-    "withLinkedin": 1150,
+    "withEmail": 943,
+    "withGithub": 1264,
+    "withStack": 1541,
+    "withLinkedin": 1152,
     "withTwitter": 503
   },
   "portfolios": [
@@ -46413,6 +46413,81 @@
       "experience": null,
       "title": "Vijay Goswami | Senior Full Stack Developer for Web, ERP and Apps",
       "location": "one React Native codebase, with the backend and admin panel to run them",
+      "status": "ok"
+    },
+    {
+      "name": "Akmal Khan",
+      "url": "https://akmal-khan.vercel.app",
+      "listedTitle": "ML, AI & Data Engineer",
+      "emails": [
+        "148akmalkhan@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Unknown122-coder"
+      ],
+      "linkedin": "https://www.linkedin.com/in/akmal-khan-ba3945307",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Svelte",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Flask",
+        "Spring",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "experience": null,
+      "title": "Akmal Khan — ML, AI and data engineer",
+      "location": "your code reaches the fixed functions, then signs the verdict",
+      "status": "ok"
+    },
+    {
+      "name": "Barath Chander E",
+      "url": "https://barathchander.is-a.dev",
+      "listedTitle": "AI Engineer | Full Stack & Creative WebGL Developer",
+      "emails": [
+        "barathchander88@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Barathchander88"
+      ],
+      "linkedin": "https://www.linkedin.com/in/barathchander882003",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Node.js",
+        "AWS",
+        "PostgreSQL",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Barath Chander E — AI Engineer &amp; Full-Stack Developer | Portfolio",
+      "location": "Erode Sengunthar Engineering College, Perundurai",
+      "status": "ok"
+    },
+    {
+      "name": "Habeeb Rahman",
+      "url": "https://habeebkasite.vercel.app",
+      "listedTitle": "Project Coordinator | Experience, Design, Product",
+      "emails": [
+        "typetohabeeb@gmail.com"
+      ],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Habeeb Rahman",
+      "location": null,
       "status": "ok"
     }
   ]
