@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-23T13:04:32.935Z",
-    "total": 2161,
-    "successful": 1857,
+    "scrapedAt": "2026-12-23T22:33:19.748Z",
+    "total": 2162,
+    "successful": 1858,
     "failed": 304,
-    "withEmail": 943,
-    "withGithub": 1264,
-    "withStack": 1541,
-    "withLinkedin": 1152,
-    "withTwitter": 503
+    "withEmail": 944,
+    "withGithub": 1265,
+    "withStack": 1542,
+    "withLinkedin": 1153,
+    "withTwitter": 504
   },
   "portfolios": [
     {
@@ -46488,6 +46488,35 @@
       "experience": null,
       "title": "Habeeb Rahman",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Doğan Can Yıldız",
+      "url": "https://www.dogancanyildiz.com/en",
+      "listedTitle": "Full Stack & AI Product Engineer",
+      "emails": [
+        "me@dogancanyildiz.com"
+      ],
+      "github": [
+        "https://github.com/dogancanyildiz"
+      ],
+      "linkedin": "https://www.linkedin.com/in/dogancanyildiz",
+      "twitter": "https://x.com/dogancannyildiz",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Rust",
+        "Swift",
+        "Node.js",
+        "Docker",
+        "PostgreSQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Doğan Can YILDIZ | Full Stack &amp; AI Product Engineer @ Dravcore",
+      "location": "the menu",
       "status": "ok"
     }
   ]
