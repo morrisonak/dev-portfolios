@@ -1,12 +1,12 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-23T22:33:19.748Z",
-    "total": 2162,
-    "successful": 1858,
+    "scrapedAt": "2026-12-24T04:51:15.068Z",
+    "total": 2163,
+    "successful": 1859,
     "failed": 304,
-    "withEmail": 944,
-    "withGithub": 1265,
-    "withStack": 1542,
+    "withEmail": 945,
+    "withGithub": 1266,
+    "withStack": 1543,
     "withLinkedin": 1153,
     "withTwitter": 504
   },
@@ -46517,6 +46517,28 @@
       "experience": null,
       "title": "Doğan Can YILDIZ | Full Stack &amp; AI Product Engineer @ Dravcore",
       "location": "the menu",
+      "status": "ok"
+    },
+    {
+      "name": "Lynx",
+      "url": "https://blog.lynxflow.co/en",
+      "listedTitle": "AI Engineer | Tech Blogger",
+      "emails": [
+        "founder@lynxflow.co"
+      ],
+      "github": [
+        "https://github.com/Lxcardoza993",
+        "https://github.com/CaiJimmy"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Go"
+      ],
+      "experience": null,
+      "title": "Lynx Tech Blog",
+      "location": null,
       "status": "ok"
     }
   ]
