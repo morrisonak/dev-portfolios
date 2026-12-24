@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-24T04:51:15.068Z",
-    "total": 2163,
-    "successful": 1859,
+    "scrapedAt": "2026-12-24T22:28:25.964Z",
+    "total": 2170,
+    "successful": 1866,
     "failed": 304,
-    "withEmail": 945,
-    "withGithub": 1266,
-    "withStack": 1543,
-    "withLinkedin": 1153,
-    "withTwitter": 504
+    "withEmail": 950,
+    "withGithub": 1272,
+    "withStack": 1550,
+    "withLinkedin": 1159,
+    "withTwitter": 508
   },
   "portfolios": [
     {
@@ -14750,24 +14750,6 @@
       "status": "ok"
     },
     {
-      "name": "Lee Robinson",
-      "url": "https://leerob.io",
-      "listedTitle": "",
-      "emails": [
-        "lee@leerob.com"
-      ],
-      "github": [
-        "https://github.com/leerob"
-      ],
-      "linkedin": "https://www.linkedin.com/in/leeerob",
-      "twitter": "https://x.com/leerob",
-      "stack": [],
-      "experience": null,
-      "title": "Lee Robinson",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Lee Warrick",
       "url": "http://leewarrick.com",
       "listedTitle": "",
@@ -24908,13 +24890,6 @@
       "name": "Yashita Namdeo",
       "url": "https://yashitanamdeo.github.io",
       "listedTitle": "",
-      "status": "skipped",
-      "error": "timeout_prone_batch"
-    },
-    {
-      "name": "Yassine Ben Zriouil",
-      "url": "https://ybz.vercel.app",
-      "listedTitle": "Full Stack-Dev",
       "status": "skipped",
       "error": "timeout_prone_batch"
     },
@@ -46538,6 +46513,228 @@
       ],
       "experience": null,
       "title": "Lynx Tech Blog",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Juan Ignacio Werkalec",
+      "url": "https://juaniw.com/?utm_source=github&utm_medium=referral&utm_campaign=developer-portfolios",
+      "listedTitle": "Senior Full-Stack Engineer, UI-first | React, Next.js, TypeScript",
+      "status": "error",
+      "error": "HTTP 403"
+    },
+    {
+      "name": "Keerthi N",
+      "url": "https://talk-to-me-nu.vercel.app",
+      "listedTitle": "AI/ML Engineer | LLM Agents, RAG & ML Systems",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Keerthi N — ML Engineer &amp; AI Systems Portfolio",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Kimkorng Mao",
+      "url": "https://kimkorngmao.com",
+      "listedTitle": "",
+      "emails": [
+        "kiimkorngmao@gmail.com"
+      ],
+      "github": [
+        "https://github.com/kimkorngmao"
+      ],
+      "linkedin": "https://www.linkedin.com/in/kimkorngmao",
+      "twitter": "https://x.com/kimkorngmao",
+      "stack": [
+        "React",
+        "Next.js",
+        "Node.js",
+        "Django",
+        "Laravel"
+      ],
+      "experience": null,
+      "title": "Home - Kimkorng Mao",
+      "location": "the need, not from the framework",
+      "status": "ok"
+    },
+    {
+      "name": "Lee Robinson",
+      "url": "https://leerob.com",
+      "listedTitle": "",
+      "emails": [],
+      "github": [
+        "https://github.com/leerob"
+      ],
+      "linkedin": "https://www.linkedin.com/in/leeerob",
+      "twitter": "https://x.com/leerob",
+      "stack": [
+        "React",
+        "Next.js",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Java"
+      ],
+      "experience": null,
+      "title": "Lee Robinson",
+      "location": "nearby schools",
+      "status": "ok"
+    },
+    {
+      "name": "Nidhi Prajapati",
+      "url": "https://www.somehowliving.tech",
+      "listedTitle": "Software Engineer | AI Agents & Web3",
+      "emails": [
+        "nidhiyp05@gmail.com"
+      ],
+      "github": [
+        "https://github.com/SomehowLiving"
+      ],
+      "linkedin": "https://www.linkedin.com/in/nidhi-prajapati-5b4483248",
+      "twitter": "https://x.com/pnyk05",
+      "stack": [
+        "Go"
+      ],
+      "experience": null,
+      "title": "Nidhi Prajapati — software engineer building AI agents &amp; web3",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Perrin Yong",
+      "url": "https://perrinyong.com/en/",
+      "listedTitle": "Software Engineer & Product Builder | AI Agents & Interactive Knowledge Systems",
+      "emails": [
+        "perrinyong@163.com"
+      ],
+      "github": [
+        "https://github.com/PerrinYong"
+      ],
+      "linkedin": "https://www.linkedin.com/in/yong-perrin-75671b405",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Astro",
+        "JavaScript",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Perrin Yong — Software Engineering, AI Agents &amp; Knowledge Networks",
+      "location": "evolving syntheses and historical structures, and follow semantic links to read further and verify e",
+      "status": "ok"
+    },
+    {
+      "name": "Utkarsh Singhal",
+      "url": "https://utkarsh-singhal.is-a.dev",
+      "listedTitle": "Software Engineer",
+      "emails": [
+        "singhalutkarsh26@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Utkarsh-Singhal-26",
+        "https://github.com/DavidHDev",
+        "https://github.com/motdotla",
+        "https://github.com/tambo-ai",
+        "https://github.com/kubestellar",
+        "https://github.com/wigggle-ui",
+        "https://github.com/TheOrcDev",
+        "https://github.com/ansvisor"
+      ],
+      "linkedin": "https://www.linkedin.com/in/singhalutkarsh26",
+      "twitter": "https://x.com/Utkarsh_2604",
+      "stack": [
+        "React",
+        "Vue",
+        "Svelte",
+        "Next.js",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Express",
+        "Django",
+        "AWS",
+        "GCP",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Firebase",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Utkarsh Singhal | Full-Stack Software Developer",
+      "location": "Delhi NCR, India",
+      "status": "ok"
+    },
+    {
+      "name": "Yassine Ben Zriouil",
+      "url": "https://yassine.benzriouil.com",
+      "listedTitle": "Software Engineer",
+      "emails": [
+        "yassinebenzriouil7@gmail.com"
+      ],
+      "github": [
+        "https://github.com/YassineBenZriouil"
+      ],
+      "linkedin": "https://www.linkedin.com/in/yassine-ben-zriouil",
+      "twitter": "https://x.com/yassine_ben_10",
+      "stack": [
+        "React",
+        "Vue",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Swift",
+        "Kotlin",
+        "Node.js",
+        "Express",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Firebase",
+        "Tailwind",
+        "GraphQL",
+        "Flutter",
+        "React Native"
+      ],
+      "experience": null,
+      "title": "Yassine Ben Zriouil (Benzriouil) · Software Engineer in Morocco",
+      "location": "a template or a random roll, shape every layer from terrain to rings, then save, share or export it",
+      "status": "ok"
+    },
+    {
+      "name": "Yiğit Arda Kıdıman",
+      "url": "https://www.kidiman.com",
+      "listedTitle": "Software Developer | Full Stack & Embedded",
+      "emails": [
+        "yigitardakidiman@gmail.com"
+      ],
+      "github": [
+        "https://github.com/yigitardakidiman"
+      ],
+      "linkedin": "https://www.linkedin.com/in/yigitardakidiman",
+      "twitter": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Django",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Yiğit Arda Kıdıman | Yazılım Geliştirici &amp; Mühendislik Öğrencisi",
       "location": null,
       "status": "ok"
     }
