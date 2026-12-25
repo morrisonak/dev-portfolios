@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-24T22:28:25.964Z",
-    "total": 2170,
-    "successful": 1866,
-    "failed": 304,
-    "withEmail": 950,
-    "withGithub": 1272,
-    "withStack": 1550,
-    "withLinkedin": 1159,
+    "scrapedAt": "2026-12-25T13:01:38.574Z",
+    "total": 2172,
+    "successful": 1867,
+    "failed": 305,
+    "withEmail": 951,
+    "withGithub": 1273,
+    "withStack": 1551,
+    "withLinkedin": 1160,
     "withTwitter": 508
   },
   "portfolios": [
@@ -46737,6 +46737,57 @@
       "title": "Yiğit Arda Kıdıman | Yazılım Geliştirici &amp; Mühendislik Öğrencisi",
       "location": null,
       "status": "ok"
+    },
+    {
+      "name": "Cedric Karungu",
+      "url": "https://cedric-karungu.vercel.app",
+      "listedTitle": "Senior Software Engineer",
+      "emails": [
+        "ckarungu921@gmail.com",
+        "your@email.com"
+      ],
+      "github": [
+        "https://github.com/Cedric921",
+        "https://github.com/ever-co",
+        "https://github.com/rtk-ai",
+        "https://github.com/MODSetter",
+        "https://github.com/Memnox",
+        "https://github.com/expo",
+        "https://github.com/react",
+        "https://github.com/Shinobi-Open-Source-Academy"
+      ],
+      "linkedin": "https://linkedin.com/in/cedric-karungu",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Angular",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Node.js",
+        "Express",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Tailwind",
+        "React Native",
+        ".NET"
+      ],
+      "experience": "8+ years",
+      "title": "Cédric Karungu — Full-stack Engineer (Next.js, NestJS, React Native)",
+      "location": "IT Management with a Fullstack specialization from Goma Digital Academy, I am a multilingual collabo",
+      "status": "ok"
+    },
+    {
+      "name": "Priyansh Modi",
+      "url": "https://priyanshmodi.vercel.app",
+      "listedTitle": "Data Engineer | Python, SQL & Snowflake",
+      "status": "error",
+      "error": "HTTP 429"
     }
   ]
 }
