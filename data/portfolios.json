@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-25T13:01:38.574Z",
-    "total": 2172,
-    "successful": 1867,
+    "scrapedAt": "2026-12-25T22:27:55.799Z",
+    "total": 2175,
+    "successful": 1870,
     "failed": 305,
-    "withEmail": 951,
-    "withGithub": 1273,
-    "withStack": 1551,
-    "withLinkedin": 1160,
-    "withTwitter": 508
+    "withEmail": 953,
+    "withGithub": 1275,
+    "withStack": 1553,
+    "withLinkedin": 1161,
+    "withTwitter": 509
   },
   "portfolios": [
     {
@@ -46788,6 +46788,76 @@
       "listedTitle": "Data Engineer | Python, SQL & Snowflake",
       "status": "error",
       "error": "HTTP 429"
+    },
+    {
+      "name": "Acheding",
+      "url": "https://zhang.beer",
+      "listedTitle": "Creative Front-End Developer",
+      "emails": [
+        "acheding@qq.com"
+      ],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "造点有意思的东西",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Muhammad Dian",
+      "url": "https://yanstd.dev",
+      "listedTitle": "Independent builder | Open-source AI tools",
+      "emails": [],
+      "github": [
+        "https://github.com/yanstd888"
+      ],
+      "linkedin": null,
+      "twitter": "https://x.com/yanstd88",
+      "stack": [
+        "Svelte",
+        "JavaScript",
+        "Go",
+        "Node.js"
+      ],
+      "experience": null,
+      "title": "YANSTD — Muhammad Dian, Independent Builder of Open-Source AI Tools",
+      "location": "Batam, Indonesia",
+      "status": "ok"
+    },
+    {
+      "name": "Prabin Sharma",
+      "url": "https://prabin-sharma-portfolio.vercel.app",
+      "listedTitle": "GenAI Developer | Three.js 72k-Particle Portfolio",
+      "emails": [
+        "prabinsharma120@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Prabin120"
+      ],
+      "linkedin": "https://linkedin.com/in/prabin120",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Express",
+        "Django",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis"
+      ],
+      "experience": "3+ years",
+      "title": "Prabin Sharma – GenAI Developer",
+      "location": "internal documentation and codebases",
+      "status": "ok"
     }
   ]
 }
