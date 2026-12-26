@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-25T22:27:55.799Z",
-    "total": 2175,
-    "successful": 1870,
+    "scrapedAt": "2026-12-26T04:34:04.589Z",
+    "total": 2178,
+    "successful": 1873,
     "failed": 305,
-    "withEmail": 953,
-    "withGithub": 1275,
-    "withStack": 1553,
-    "withLinkedin": 1161,
-    "withTwitter": 509
+    "withEmail": 955,
+    "withGithub": 1277,
+    "withStack": 1555,
+    "withLinkedin": 1163,
+    "withTwitter": 510
   },
   "portfolios": [
     {
@@ -46857,6 +46857,89 @@
       "experience": "3+ years",
       "title": "Prabin Sharma – GenAI Developer",
       "location": "internal documentation and codebases",
+      "status": "ok"
+    },
+    {
+      "name": "Charles Henry Tinoy",
+      "url": "https://charlzk.vercel.app",
+      "listedTitle": "Full-Stack & Cross-Platform Software Engineer | Student",
+      "emails": [
+        "charleshenrytinoy8@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Charliezkie-cloud"
+      ],
+      "linkedin": "https://www.linkedin.com/in/charles-henry-m-tinoy-jr-275612341",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Go",
+        "Java",
+        "PHP",
+        "Laravel",
+        "PostgreSQL",
+        "MySQL",
+        "Firebase",
+        "Tailwind",
+        "React Native",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Charles Henry Tinoy Jr. | Software Engineer",
+      "location": "Cebu City, specializing in web, desktop and mobile applications solutions",
+      "status": "ok"
+    },
+    {
+      "name": "Prodhosh V S",
+      "url": "https://prodhosh.me",
+      "listedTitle": "Developer & Designer | A 3D Portfolio You Fly",
+      "emails": [
+        "hello@prodhosh.me"
+      ],
+      "github": [
+        "https://github.com/prodhosh",
+        "https://github.com/PRODHOSH"
+      ],
+      "linkedin": "https://www.linkedin.com/in/prodhoshvs",
+      "twitter": "https://x.com/prodhosh3",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Spring",
+        "AWS",
+        "Docker",
+        "PostgreSQL",
+        "MySQL",
+        "Tailwind",
+        "React Native",
+        ".NET",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Prodhosh V S, full-stack developer and designer in Chennai",
+      "location": "problem to result",
+      "status": "ok"
+    },
+    {
+      "name": "Vibhav Patel",
+      "url": "https://vibhavpatel.site",
+      "listedTitle": "Full-Stack Web Development| Student",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Vibhav Patel | Web Developer",
+      "location": null,
       "status": "ok"
     }
   ]
