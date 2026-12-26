@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-26T12:24:49.204Z",
-    "total": 2180,
-    "successful": 1875,
+    "scrapedAt": "2026-12-26T21:22:36.014Z",
+    "total": 2183,
+    "successful": 1878,
     "failed": 305,
-    "withEmail": 957,
-    "withGithub": 1279,
-    "withStack": 1557,
-    "withLinkedin": 1164,
+    "withEmail": 959,
+    "withGithub": 1282,
+    "withStack": 1560,
+    "withLinkedin": 1166,
     "withTwitter": 510
   },
   "portfolios": [
@@ -46995,6 +46995,106 @@
       "experience": null,
       "title": "Rahul Knox (Rahul Sharma) — Web Developer, Cybersecurity &amp; OSINT Portfolio",
       "location": "public registries by license plate number",
+      "status": "ok"
+    },
+    {
+      "name": "Adam Mudianto",
+      "url": "https://mudiadamz.github.io",
+      "listedTitle": "Developer Lead",
+      "emails": [],
+      "github": [
+        "https://github.com/mudiadamz",
+        "https://github.com/rizafahmi"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Angular",
+        "Python",
+        "Rust",
+        "Go",
+        "Spring",
+        "MySQL",
+        "Flutter"
+      ],
+      "experience": null,
+      "title": "Adam Mudianto, Developer Lead dari Indonesia",
+      "location": "a WhatsApp group and get one complete list",
+      "status": "ok"
+    },
+    {
+      "name": "Apoorv Pal",
+      "url": "https://apoorvpal.tech",
+      "listedTitle": "AI Systems | Backend & Retrieval",
+      "emails": [
+        "apoorvpal2007@gmail.com",
+        "you@company.com"
+      ],
+      "github": [
+        "https://github.com/Ninjax26",
+        "https://github.com/docling-project",
+        "https://github.com/deepset-ai",
+        "https://github.com/promptfoo"
+      ],
+      "linkedin": "https://www.linkedin.com/in/apoorv-pal-1219a52bb",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Ruby",
+        "Docker",
+        "PostgreSQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Apoorv Pal — Software Engineer | AI Systems &amp; Backend",
+      "location": "New Delhi,",
+      "status": "ok"
+    },
+    {
+      "name": "Ayushman Mohapatra",
+      "url": "https://www.ayushmaninbox.dev",
+      "listedTitle": "Full Stack Developer | Founder of Forke & Senvor",
+      "emails": [
+        "hi@ayushmaninbox.dev"
+      ],
+      "github": [
+        "https://github.com/ayushmaninbox",
+        "https://github.com/forke-org"
+      ],
+      "linkedin": "https://www.linkedin.com/in/ayushman-mohapatra",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Java",
+        "PHP",
+        "Swift",
+        "Node.js",
+        "Express",
+        "Spring",
+        "AWS",
+        "GCP",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Tailwind",
+        "React Native"
+      ],
+      "experience": null,
+      "title": "Ayushman | full stack developer, founder of Forke &amp; Senvor",
+      "location": "the middle",
       "status": "ok"
     }
   ]
