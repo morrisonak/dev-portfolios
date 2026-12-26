@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-26T04:34:04.589Z",
-    "total": 2178,
-    "successful": 1873,
+    "scrapedAt": "2026-12-26T12:24:49.204Z",
+    "total": 2180,
+    "successful": 1875,
     "failed": 305,
-    "withEmail": 955,
-    "withGithub": 1277,
-    "withStack": 1555,
-    "withLinkedin": 1163,
+    "withEmail": 957,
+    "withGithub": 1279,
+    "withStack": 1557,
+    "withLinkedin": 1164,
     "withTwitter": 510
   },
   "portfolios": [
@@ -46940,6 +46940,61 @@
       "experience": null,
       "title": "Vibhav Patel | Web Developer",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Lucas Comte",
+      "url": "https://lucascomte.com",
+      "listedTitle": "AI Engineer | Ex-CERN",
+      "emails": [
+        "contact@lucascomte.com"
+      ],
+      "github": [
+        "https://github.com/lcomte"
+      ],
+      "linkedin": "https://www.linkedin.com/in/lucas-comte-2011a1161",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Go",
+        "Node.js",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "experience": null,
+      "title": "Lucas Comte | AI engineer, ex-CERN: projects and CV",
+      "location": "your past bids",
+      "status": "ok"
+    },
+    {
+      "name": "Rahul Sharma",
+      "url": "https://rahulknox.cyou",
+      "listedTitle": "Web Developer & Cybersecurity | OSINT Builder",
+      "emails": [
+        "knoxsharma9741@gmail.com"
+      ],
+      "github": [
+        "https://github.com/rahulknox",
+        "https://github.com/Rahulknox",
+        "https://github.com/King143rahul"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "Python",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Rahul Knox (Rahul Sharma) — Web Developer, Cybersecurity &amp; OSINT Portfolio",
+      "location": "public registries by license plate number",
       "status": "ok"
     }
   ]
