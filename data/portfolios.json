@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-26T21:22:36.014Z",
-    "total": 2183,
-    "successful": 1878,
-    "failed": 305,
-    "withEmail": 959,
-    "withGithub": 1282,
-    "withStack": 1560,
-    "withLinkedin": 1166,
-    "withTwitter": 510
+    "scrapedAt": "2026-12-27T21:52:16.053Z",
+    "total": 2164,
+    "successful": 1862,
+    "failed": 302,
+    "withEmail": 951,
+    "withGithub": 1272,
+    "withStack": 1549,
+    "withLinkedin": 1157,
+    "withTwitter": 508
   },
   "portfolios": [
     {
@@ -516,40 +516,6 @@
       "status": "ok"
     },
     {
-      "name": "Abdul Momin",
-      "url": "https://abdulmomin.dev",
-      "listedTitle": "Software Engineer | Full Stack Engineer",
-      "emails": [
-        "your@email.com"
-      ],
-      "github": [
-        "https://github.com/Momin-786"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "Vue",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Java",
-        "Node.js",
-        "Spring",
-        "AWS",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Tailwind",
-        ".NET"
-      ],
-      "experience": null,
-      "title": "Abdul Momin | Full Stack Software Engineer",
-      "location": "scratch to Series A",
-      "status": "ok"
-    },
-    {
       "name": "Abdul Quddus",
       "url": "https://quddus.is-a.dev",
       "listedTitle": "Typescript Developer",
@@ -658,36 +624,6 @@
       "experience": "4+ years",
       "title": "Abdul Rehman – Fullstack Developer",
       "location": "WordPress config, and optimized React build",
-      "status": "ok"
-    },
-    {
-      "name": "Abdul Samad",
-      "url": "https://samadd.vercel.app",
-      "listedTitle": "Software Developer",
-      "emails": [],
-      "github": [
-        "https://github.com/abdulsamad",
-        "https://github.com/abdulsamad2002"
-      ],
-      "linkedin": "https://linkedin.com/in/abdulsamad",
-      "twitter": null,
-      "stack": [
-        "Angular",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Node.js",
-        "AWS",
-        "Docker",
-        "MongoDB",
-        "MySQL",
-        ".NET"
-      ],
-      "experience": null,
-      "title": "Abdul Samad | Software Developer",
-      "location": null,
       "status": "ok"
     },
     {
@@ -1667,13 +1603,6 @@
       "title": "Afaq Awan Portfolio",
       "location": null,
       "status": "ok"
-    },
-    {
-      "name": "Aftab Alam",
-      "url": "https://datasciencefolio.streamlit.app",
-      "listedTitle": "An Open-Source, Customizable Portfolio Template For Ai/Ml/Dl Developers And Data Scientists",
-      "status": "error",
-      "error": "fetch failed"
     },
     {
       "name": "Agrawal Pratham",
@@ -3159,20 +3088,6 @@
       "status": "ok"
     },
     {
-      "name": "Anshul Chauhan",
-      "url": "https://anshulchauhan.dev",
-      "listedTitle": "Full Stack Developer | Ios-Style Portfolio",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Anshul Chauhan | Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Anshul Dev",
       "url": "https://github.com/AnshulGora/portfolio_template_v1",
       "listedTitle": "Software Developer | Web Solutions",
@@ -4534,38 +4449,6 @@
       "status": "ok"
     },
     {
-      "name": "Avisek Ray",
-      "url": "https://avisek.codeltix.com",
-      "listedTitle": "Full Stack Developer",
-      "emails": [
-        "biisal.int@gmail.com",
-        "john@codeltix.com"
-      ],
-      "github": [
-        "https://github.com/biisal"
-      ],
-      "linkedin": "https://www.linkedin.com/in/biisal",
-      "twitter": "https://x.com/biisal18",
-      "stack": [
-        "React",
-        "Svelte",
-        "Next.js",
-        "TypeScript",
-        "Python",
-        "Go",
-        "Django",
-        "AWS",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis"
-      ],
-      "experience": null,
-      "title": "Avisek Ray (biisal) | Full-Stack Developer Portfolio",
-      "location": "India specializing in backend development with Python and Go, and frontend development with Next",
-      "status": "ok"
-    },
-    {
       "name": "Avnish Kumar",
       "url": "https://theavnishkumar.in",
       "listedTitle": "Full Stack Developer",
@@ -4827,23 +4710,6 @@
       "stack": [],
       "experience": null,
       "title": "Azaan Suhail: Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Badhon Ai",
-      "url": "https://www.badhon.online",
-      "listedTitle": "",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": "https://x.com/badhonai",
-      "stack": [
-        "React",
-        "TypeScript"
-      ],
-      "experience": null,
-      "title": "Badhon Biswas | UI/UX Designer & Developer",
       "location": null,
       "status": "ok"
     },
@@ -6821,29 +6687,6 @@
       ],
       "experience": null,
       "title": "EclecticCoding",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Chuckz Okoye",
-      "url": "https://chuckzokoye.com",
-      "listedTitle": "",
-      "emails": [],
-      "github": [],
-      "linkedin": "https://www.linkedin.com/in/chuckzokoye",
-      "twitter": "https://twitter.com/chuckzokoye",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Django",
-        "GraphQL",
-        "Figma"
-      ],
-      "experience": "5+ years",
-      "title": "FullStack Software Engineer – Chuckz Okoye",
       "location": null,
       "status": "ok"
     },
@@ -9727,36 +9570,6 @@
       "status": "ok"
     },
     {
-      "name": "Franck Galliod",
-      "url": "https://www.franckwebpro.com",
-      "listedTitle": "Full Stack & Webflow Developer",
-      "emails": [
-        "contact@franckwebpro.com"
-      ],
-      "github": [
-        "https://github.com/FranckWebPro",
-        "https://github.com/WildCodeSchool-2024-02"
-      ],
-      "linkedin": "https://www.linkedin.com/in/franck-galliod",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Express",
-        "MySQL",
-        "Tailwind",
-        ".NET",
-        "Figma"
-      ],
-      "experience": null,
-      "title": "Portfolio Développeur Web Next.js - FranckWebPro",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Franco Ruiz",
       "url": "https://francoruiz.dev",
       "listedTitle": "Staff Frontend Engineer",
@@ -10442,20 +10255,6 @@
       "experience": null,
       "title": "Ghulam Mujtaba | Full Stack Developer, Data Scientist &amp; AI Specialist",
       "location": "Lahore, Pakistan",
-      "status": "ok"
-    },
-    {
-      "name": "Gianluca Fiore",
-      "url": "http://gianlucafiore.it",
-      "listedTitle": "",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Welcome to nginx!",
-      "location": null,
       "status": "ok"
     },
     {
@@ -15081,13 +14880,6 @@
       "status": "ok"
     },
     {
-      "name": "Loc Le",
-      "url": "https://looc.dev",
-      "listedTitle": "",
-      "status": "error",
-      "error": "fetch failed"
-    },
-    {
       "name": "Long Do",
       "url": "https://longpdo.github.io",
       "listedTitle": "",
@@ -17992,32 +17784,6 @@
       "status": "ok"
     },
     {
-      "name": "Mukesh",
-      "url": "https://themukesh.com",
-      "listedTitle": "Java,React, next.js, Full Stack Developer",
-      "emails": [
-        "contact@themukesh.com"
-      ],
-      "github": [
-        "https://github.com/rtrmukesh"
-      ],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "Python",
-        "Java",
-        "Kotlin",
-        "Node.js",
-        "React Native"
-      ],
-      "experience": null,
-      "title": "Mukesh Murugaiyan | Full Stack Developer",
-      "location": "Tamil Nadu, India",
-      "status": "ok"
-    },
-    {
       "name": "Mukul Chugh",
       "url": "https://mukulchugh.com",
       "listedTitle": "",
@@ -19020,26 +18786,6 @@
       "experience": null,
       "title": "Nitesh Seram",
       "location": "best minds out there through open source",
-      "status": "ok"
-    },
-    {
-      "name": "Nitish",
-      "url": "https://nitishkr.fun",
-      "listedTitle": "",
-      "emails": [],
-      "github": [
-        "https://github.com/nk2552003"
-      ],
-      "linkedin": "https://www.linkedin.com/in/nk2552003",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript"
-      ],
-      "experience": null,
-      "title": "Nitish - Developer &amp; Photographer",
-      "location": null,
       "status": "ok"
     },
     {
@@ -24831,13 +24577,6 @@
       "error": "timeout_prone_batch"
     },
     {
-      "name": "Xqyet",
-      "url": "https://xqyet.dev",
-      "listedTitle": "Full Stack Developer",
-      "status": "skipped",
-      "error": "timeout_prone_batch"
-    },
-    {
       "name": "Yagyaraj Lodhi",
       "url": "https://yagyaraj.com",
       "listedTitle": "Full Stack AI Developer",
@@ -25199,38 +24938,6 @@
       "status": "ok"
     },
     {
-      "name": "Valentin Lefrançois",
-      "url": "https://valentinlefrancois.dev",
-      "listedTitle": "Senior Full Stack Engineer",
-      "emails": [
-        "contact@valentin-lefrancois.dev"
-      ],
-      "github": [
-        "https://github.com/valentinlefrancois"
-      ],
-      "linkedin": "https://www.linkedin.com/in/valentin-lefrancois",
-      "twitter": null,
-      "stack": [
-        "React",
-        "TypeScript",
-        "Python",
-        "Node.js",
-        "Express",
-        "AWS",
-        "GCP",
-        "Docker",
-        "Kubernetes",
-        "PostgreSQL",
-        "MongoDB",
-        "React Native",
-        ".NET"
-      ],
-      "experience": null,
-      "title": "Valentin Lefrançois - Software Engineer",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Luca Félix",
       "url": "https://luca-felix.com",
       "listedTitle": "Design System Engineer | Digital Product Designer & Developer",
@@ -25450,20 +25157,6 @@
       "experience": null,
       "title": "Befikir Shimelis | Building Digital Experiences",
       "location": "any device",
-      "status": "ok"
-    },
-    {
-      "name": "Katey Philip",
-      "url": "https://portfolio-katey.vercel.app",
-      "listedTitle": "Frontend Developer",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Katey Philip - Frontend Developer",
-      "location": null,
       "status": "ok"
     },
     {
@@ -29387,38 +29080,6 @@
       "status": "ok"
     },
     {
-      "name": "Akhileswar Kamale",
-      "url": "https://akhileswar6.github.io/Portfolio/",
-      "listedTitle": "Full Stack Developer",
-      "emails": [
-        "akhilkamale@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Akhileswar6"
-      ],
-      "linkedin": "https://www.linkedin.com/in/akhileswar-kamale",
-      "twitter": null,
-      "stack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Node.js",
-        "Express",
-        "Docker",
-        "MongoDB",
-        "MySQL",
-        "Firebase",
-        "Tailwind",
-        ".NET"
-      ],
-      "experience": null,
-      "title": "Portfolio | Creative Developer",
-      "location": "Tirupati, India, passionate about turning complex problems into simple, beautiful and intuitive desi",
-      "status": "ok"
-    },
-    {
       "name": "Shawn Kurtnelle Lewis",
       "url": "https://shawnklewis.com",
       "listedTitle": "Augmented Software Engineer | Systems Architect",
@@ -30493,20 +30154,6 @@
       ],
       "experience": null,
       "title": "Admin — Login — ANDRIANAIVO Blaise Ismaël | Dev Full Stack Madagascar",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Nikhil Kumar",
-      "url": "https://routesguard.lovable.app/r/portfolio",
-      "listedTitle": "Full Stack Developer | Backend Developer",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Nikhil — Full-stack Engineer & Product Designer",
       "location": null,
       "status": "ok"
     },
@@ -33759,26 +33406,6 @@
       "status": "ok"
     },
     {
-      "name": "Sahil Md",
-      "url": "https://macios.vercel.app",
-      "listedTitle": "Full Stack Software Engineer | Specialist in AI Integration & Software Development | Freelancer",
-      "emails": [],
-      "github": [
-        "https://github.com/Sudhanshu-khosla-26"
-      ],
-      "linkedin": "https://linkedin.com/in/sudhanshu-khosla-a05b4a298",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Node.js",
-        "AWS"
-      ],
-      "experience": null,
-      "title": "Sahil | Full Stack Developer Portfolio",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Vishnu Rohith B",
       "url": "https://vishnurohithb.dev",
       "listedTitle": "Full-Stack Developer",
@@ -34178,40 +33805,6 @@
       ],
       "experience": null,
       "title": "Prakhar Patel - Senior Software Engineer",
-      "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Pahasara Ridmaka",
-      "url": "https://pahasara.me",
-      "listedTitle": "Aspiring Data Engineer",
-      "emails": [
-        "pridmaka@gmail.com"
-      ],
-      "github": [
-        "https://github.com/pahasara-ridmaka"
-      ],
-      "linkedin": "https://linkedin.com/in/pahasara-ridmaka",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Java",
-        "Django",
-        "Flask",
-        "AWS",
-        "PostgreSQL",
-        "MongoDB",
-        "MySQL",
-        "Tailwind",
-        "Figma",
-        "WordPress"
-      ],
-      "experience": null,
-      "title": "Portfolio | Pahasara Ridmaka",
       "location": null,
       "status": "ok"
     },
@@ -38447,36 +38040,6 @@
       "status": "ok"
     },
     {
-      "name": "Pranava Jayanthi Krishna",
-      "url": "https://pranavajk.com",
-      "listedTitle": "Senior Software Engineer | AI Engineering",
-      "emails": [
-        "jkpranava16@gmail.com"
-      ],
-      "github": [
-        "https://github.com/pranavajk1"
-      ],
-      "linkedin": "https://www.linkedin.com/in/pranava-j-k",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "Python",
-        "Java",
-        "Node.js",
-        "Spring",
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "PostgreSQL"
-      ],
-      "experience": null,
-      "title": "Pranava Jayanthi Krishna",
-      "location": "federated query engines and durable orchestration up through the services and interfaces on top",
-      "status": "ok"
-    },
-    {
       "name": "Adnan Khan",
       "url": "https://adnan-portfolio-web.onrender.com",
       "listedTitle": "Developer | Innovative UI Designer",
@@ -42589,20 +42152,6 @@
       "status": "ok"
     },
     {
-      "name": "Neel Patel",
-      "url": "https://muse.ai/s/neel-patel-portfolio-tomas-style-xzxx6m5xtl3huxh/44rs8uC9gN1nl-HjxoLSA9T-gfn27ZKRX8RhxAimXuw",
-      "listedTitle": "IT Support | Help Desk | Junior Network & Cybersecurity",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [],
-      "experience": null,
-      "title": "Muse — Your Personal AI Agent",
-      "location": null,
-      "status": "ok"
-    },
-    {
       "name": "Facundo Allia Fernandez",
       "url": "https://facundoallia.github.io",
       "listedTitle": "Data Scientist | AI Engineer | Quantitative Finance",
@@ -42903,30 +42452,6 @@
       "experience": null,
       "title": "Biprodas Roy · Software Engineer",
       "location": "scalable APIs to polished interfaces",
-      "status": "ok"
-    },
-    {
-      "name": "Vojtěch Klepáček",
-      "url": "https://klepacek.xyz",
-      "listedTitle": "Full Stack Developer",
-      "emails": [
-        "vojtechklep@gmail.com"
-      ],
-      "github": [
-        "https://github.com/klepacek"
-      ],
-      "linkedin": "https://www.linkedin.com/in/vklepacek",
-      "twitter": null,
-      "stack": [
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Node.js",
-        "PostgreSQL"
-      ],
-      "experience": null,
-      "title": "Vojtěch Klepáček",
-      "location": null,
       "status": "ok"
     },
     {
@@ -44894,40 +44419,6 @@
       "experience": null,
       "title": "Nazarii Lesniak — Software Engineer",
       "location": null,
-      "status": "ok"
-    },
-    {
-      "name": "Yogender",
-      "url": "https://Yogender.me",
-      "listedTitle": "AI Systems & Full-Stack Developer",
-      "emails": [
-        "yogender.tech@gmail.com"
-      ],
-      "github": [
-        "https://github.com/Yogi-ya",
-        "https://github.com/YOGI-YA",
-        "https://github.com/YogenderVermaa"
-      ],
-      "linkedin": "https://www.linkedin.com/in/yogendervermaa",
-      "twitter": "https://x.com/yogendervermaa",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "Go",
-        "Node.js",
-        "Express",
-        "Docker",
-        "PostgreSQL",
-        "MongoDB",
-        "Tailwind",
-        "GraphQL"
-      ],
-      "experience": null,
-      "title": "Yogender Verma — Full-Stack Developer &amp; AI Systems Engineer",
-      "location": "real production builds",
       "status": "ok"
     },
     {
@@ -47095,6 +46586,105 @@
       "experience": null,
       "title": "Ayushman | full stack developer, founder of Forke &amp; Senvor",
       "location": "the middle",
+      "status": "ok"
+    },
+    {
+      "name": "Aayush Chaudhary",
+      "url": "https://www.aayushmern.in",
+      "listedTitle": "Full Stack Developer | AI Integration | DevOps",
+      "emails": [
+        "aayushc951@gmail.com"
+      ],
+      "github": [
+        "https://github.com/aayuxhchaudhary"
+      ],
+      "linkedin": "https://www.linkedin.com/in/aayuxhchaudhary",
+      "twitter": "https://x.com/ayushcenzo",
+      "stack": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Node.js",
+        "Express",
+        "Spring",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Aayush Chaudhary — Full Stack Developer | aayushmern",
+      "location": "Kaithal, Haryana, India, focused on cybersecurity and building scalable web applications with React,",
+      "status": "ok"
+    },
+    {
+      "name": "Chandraprakash Darji",
+      "url": "https://www.elregaldo.com",
+      "listedTitle": "Software Engineer | TypeScript, Backend & DevOps",
+      "emails": [
+        "me@elregaldo.com"
+      ],
+      "github": [
+        "https://github.com/Chandraprakash-Darji",
+        "https://github.com/chandraprakash-darji",
+        "https://github.com/get-brickkit"
+      ],
+      "linkedin": "https://www.linkedin.com/in/chandraprakash-darji",
+      "twitter": "https://twitter.com/chandra_7852",
+      "stack": [
+        "React",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Rust",
+        "Go",
+        "Node.js",
+        "Docker",
+        "Kubernetes",
+        "PostgreSQL",
+        "Redis",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Chandraprakash Darji, TypeScript and backend developer in India",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Pranav Dhabale",
+      "url": "https://pranavdhabale.vercel.app",
+      "listedTitle": "Research Analyst | Finance Student",
+      "emails": [],
+      "github": [
+        "https://github.com/dpraanav558-glitch"
+      ],
+      "linkedin": "https://www.linkedin.com/in/pranav-dhabale",
+      "twitter": null,
+      "stack": [
+        "JavaScript"
+      ],
+      "experience": null,
+      "title": "Pranav Dhabale: 3D portfolio of a research analyst in Mumbai",
+      "location": "UPI and mutual funds to the RBI and digital currency",
+      "status": "ok"
+    },
+    {
+      "name": "Rajan Rajawat",
+      "url": "https://rajanrajawat.in/",
+      "listedTitle": "AI Engineer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Python"
+      ],
+      "experience": null,
+      "title": "Rajan Rajawat | Portfolio",
+      "location": "Mumbai, India",
       "status": "ok"
     }
   ]
