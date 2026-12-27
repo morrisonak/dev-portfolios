@@ -1,10 +1,10 @@
 # 🎨 Dev Portfolios
 
-> **A searchable, filterable showcase of 1,500+ developer portfolio websites.**
+> **A searchable, filterable showcase of 1,800+ developer portfolio websites.**
 
 [![Live Site](https://img.shields.io/badge/Live_Site-dev--portfolios.pages.dev-violet?style=for-the-badge)](https://dev-portfolios.pages.dev)
 [![Auto-Updated](https://img.shields.io/badge/data-auto--updated-success?style=for-the-badge)](https://github.com/morrisonak/dev-portfolios/actions)
-[![Portfolios](https://img.shields.io/badge/portfolios-1500+-blue?style=for-the-badge)](#)
+[![Portfolios](https://img.shields.io/badge/portfolios-1800+-blue?style=for-the-badge)](#)
 
 Browse, search, and filter developer portfolios by **tech stack**, **experience level**, and more. Data is sourced from [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) and automatically kept in sync.
 
@@ -43,7 +43,7 @@ Raw data available at [`data/portfolios.json`](./data/portfolios.json).
 
 ## 🔄 How Auto-Update Works
 
-1. GitHub Actions cron runs every 6 hours
+1. [Build & Deploy](https://github.com/morrisonak/dev-portfolios/actions/workflows/deploy.yml) is scheduled every 6 hours
 2. `scrape-delta.mjs` diffs upstream README against our `portfolios.json`
 3. Only **new** sites are scraped, **removed** sites are pruned
 4. Updated JSON is committed back to the repo
@@ -54,7 +54,7 @@ No full re-scrapes. Surgical delta updates only.
 ## 🚀 Development
 
 ```bash
-npm install
+npm ci
 npm run build        # Build static site
 npm run preview      # Preview locally
 ```
