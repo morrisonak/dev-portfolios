@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-27T21:52:16.053Z",
-    "total": 2164,
-    "successful": 1862,
+    "scrapedAt": "2026-12-28T15:33:14.233Z",
+    "total": 2166,
+    "successful": 1864,
     "failed": 302,
-    "withEmail": 951,
-    "withGithub": 1272,
-    "withStack": 1549,
-    "withLinkedin": 1157,
+    "withEmail": 953,
+    "withGithub": 1274,
+    "withStack": 1551,
+    "withLinkedin": 1159,
     "withTwitter": 508
   },
   "portfolios": [
@@ -46685,6 +46685,64 @@
       "experience": null,
       "title": "Rajan Rajawat | Portfolio",
       "location": "Mumbai, India",
+      "status": "ok"
+    },
+    {
+      "name": "Aadesh Gurav",
+      "url": "https://aadeshgurav.online",
+      "listedTitle": "Applied AI Engineer | Python Backend",
+      "emails": [
+        "guravaadesh99@gmail.com"
+      ],
+      "github": [
+        "https://github.com/AadeshGurav"
+      ],
+      "linkedin": "https://www.linkedin.com/in/aadesh-gurav",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "Go",
+        "Ruby",
+        "PHP",
+        "Django",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Firebase",
+        "Flutter"
+      ],
+      "experience": null,
+      "title": "Aadesh Gurav | Applied AI Engineer, LLM &amp; Python Backend",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Harsh Vijay",
+      "url": "https://www.harshvijay.com",
+      "listedTitle": "Freelance Web Developer | Websites, CRMs, Apps and AI Tools",
+      "emails": [
+        "harshvijay63@gmail.com"
+      ],
+      "github": [
+        "https://github.com/harshvijay63"
+      ],
+      "linkedin": "https://www.linkedin.com/in/harsh-vijay-ba6413193",
+      "twitter": null,
+      "stack": [
+        "Next.js",
+        "Go",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Harsh Vijay, freelance web developer in India",
+      "location": "a list",
       "status": "ok"
     }
   ]
