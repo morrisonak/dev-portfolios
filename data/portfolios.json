@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-29T14:31:09.676Z",
-    "total": 2171,
-    "successful": 1869,
-    "failed": 302,
-    "withEmail": 957,
-    "withGithub": 1279,
-    "withStack": 1556,
-    "withLinkedin": 1164,
-    "withTwitter": 510
+    "scrapedAt": "2026-12-29T23:04:03.076Z",
+    "total": 2174,
+    "successful": 1871,
+    "failed": 303,
+    "withEmail": 958,
+    "withGithub": 1281,
+    "withStack": 1558,
+    "withLinkedin": 1165,
+    "withTwitter": 511
   },
   "portfolios": [
     {
@@ -46664,23 +46664,6 @@
       "status": "ok"
     },
     {
-      "name": "Rajan Rajawat",
-      "url": "https://rajanrajawat.in/",
-      "listedTitle": "AI Engineer",
-      "emails": [],
-      "github": [],
-      "linkedin": null,
-      "twitter": null,
-      "stack": [
-        "JavaScript",
-        "Python"
-      ],
-      "experience": null,
-      "title": "Rajan Rajawat | Portfolio",
-      "location": "Mumbai, India",
-      "status": "ok"
-    },
-    {
       "name": "Aadesh Gurav",
       "url": "https://aadeshgurav.online",
       "listedTitle": "Applied AI Engineer | Python Backend",
@@ -46889,6 +46872,81 @@
       "experience": null,
       "title": "Manan Patel — Python Developer",
       "location": "a single YAML file",
+      "status": "ok"
+    },
+    {
+      "name": "Marcos Raviolo",
+      "url": "https://marcosraviolo.com",
+      "listedTitle": "AI Engineer | Apps, AI Agents & Web Design",
+      "emails": [
+        "marcos@ramiro.studio"
+      ],
+      "github": [
+        "https://github.com/MarcosKiyo"
+      ],
+      "linkedin": "https://www.linkedin.com/in/marcosraviolo",
+      "twitter": null,
+      "stack": [
+        "Next.js",
+        "Python",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "experience": null,
+      "title": "Marcos Raviolo · AI Engineer y consultor en IA aplicada",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Md Mizan",
+      "url": "https://www.md-mizan.vercel.app",
+      "listedTitle": "",
+      "status": "error",
+      "error": "fetch failed"
+    },
+    {
+      "name": "Rajan Rajawat",
+      "url": "https://rajanrajawat.in",
+      "listedTitle": "AI Engineer",
+      "emails": [],
+      "github": [],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "JavaScript",
+        "Python"
+      ],
+      "experience": null,
+      "title": "Rajan Rajawat | Portfolio",
+      "location": "Mumbai, India",
+      "status": "ok"
+    },
+    {
+      "name": "Saeid Doroudi",
+      "url": "https://saeiddoroudi.ir",
+      "listedTitle": "",
+      "emails": [],
+      "github": [
+        "https://github.com/doroudi"
+      ],
+      "linkedin": null,
+      "twitter": "https://x.com/0xKaiBi",
+      "stack": [
+        "Vue",
+        "Angular",
+        "Astro",
+        "TypeScript",
+        "JavaScript",
+        "Azure",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis",
+        "Flutter"
+      ],
+      "experience": null,
+      "title": "Saeid Doroudi",
+      "location": null,
       "status": "ok"
     }
   ]
