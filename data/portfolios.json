@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-29T01:28:17.780Z",
-    "total": 2169,
-    "successful": 1866,
-    "failed": 303,
-    "withEmail": 955,
-    "withGithub": 1276,
-    "withStack": 1553,
-    "withLinkedin": 1161,
-    "withTwitter": 509
+    "scrapedAt": "2026-12-29T14:31:09.676Z",
+    "total": 2171,
+    "successful": 1869,
+    "failed": 302,
+    "withEmail": 957,
+    "withGithub": 1279,
+    "withStack": 1556,
+    "withLinkedin": 1164,
+    "withTwitter": 510
   },
   "portfolios": [
     {
@@ -29288,13 +29288,6 @@
       "status": "ok"
     },
     {
-      "name": "Akashkumar Jadav",
-      "url": "https://akashjadav.com",
-      "listedTitle": "Founder & Senior Full Stack Engineer",
-      "status": "error",
-      "error": "fetch failed"
-    },
-    {
       "name": "Alexis De Jesus",
       "url": "https://www.aalexis.fr",
       "listedTitle": "Full Stack Developer",
@@ -46812,6 +46805,91 @@
       "listedTitle": "Software Engineer & Poet",
       "status": "error",
       "error": "HTTP 403"
+    },
+    {
+      "name": "Al Nahian",
+      "url": "https://nahian.bd",
+      "listedTitle": "Software Engineer & Agentic Builder | Laravel, Vue, AI",
+      "emails": [],
+      "github": [
+        "https://github.com/alnahian2003",
+        "https://github.com/me-shaon",
+        "https://github.com/phpfour",
+        "https://github.com/mrhm-dev",
+        "https://github.com/iammuttaqi",
+        "https://github.com/MehbubRashid",
+        "https://github.com/PovilasKorop",
+        "https://github.com/taylorotwell",
+        "https://github.com/calebporzio",
+        "https://github.com/aarondfrancis"
+      ],
+      "linkedin": "https://www.linkedin.com/in/alnahian2003",
+      "twitter": "https://x.com/alnahian2003",
+      "stack": [
+        "React",
+        "Vue",
+        "Astro",
+        "JavaScript",
+        "PHP",
+        "Node.js",
+        "Laravel",
+        "Tailwind",
+        ".NET",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Al Nahian · Software Engineer · Agentic Builder",
+      "location": "scratch,",
+      "status": "ok"
+    },
+    {
+      "name": "Gianluca Fiore",
+      "url": "https://www.gianlucafiore.it",
+      "listedTitle": "",
+      "emails": [
+        "gianlucafiore@fountainpencreator.com"
+      ],
+      "github": [
+        "https://github.com/Donearm",
+        "https://github.com/gurusabarish"
+      ],
+      "linkedin": "https://www.linkedin.com/in/gianluca-fiore-a70913b6",
+      "twitter": null,
+      "stack": [
+        "Python",
+        "Go",
+        "Figma"
+      ],
+      "experience": null,
+      "title": "Gianluca Fiore",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Manan Patel",
+      "url": "https://mananp.vercel.app",
+      "listedTitle": "Python Developer",
+      "emails": [
+        "manan.work75@gmail.com"
+      ],
+      "github": [
+        "https://github.com/mananpatel08"
+      ],
+      "linkedin": "https://www.linkedin.com/in/manan-patel",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Python",
+        "Django",
+        "Docker",
+        "PostgreSQL",
+        "MySQL"
+      ],
+      "experience": null,
+      "title": "Manan Patel — Python Developer",
+      "location": "a single YAML file",
+      "status": "ok"
     }
   ]
 }
