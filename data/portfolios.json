@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-28T15:33:14.233Z",
-    "total": 2166,
-    "successful": 1864,
-    "failed": 302,
-    "withEmail": 953,
-    "withGithub": 1274,
-    "withStack": 1551,
-    "withLinkedin": 1159,
-    "withTwitter": 508
+    "scrapedAt": "2026-12-29T01:28:17.780Z",
+    "total": 2169,
+    "successful": 1866,
+    "failed": 303,
+    "withEmail": 955,
+    "withGithub": 1276,
+    "withStack": 1553,
+    "withLinkedin": 1161,
+    "withTwitter": 509
   },
   "portfolios": [
     {
@@ -46744,6 +46744,74 @@
       "title": "Harsh Vijay, freelance web developer in India",
       "location": "a list",
       "status": "ok"
+    },
+    {
+      "name": "Aarunav Malhotra",
+      "url": "https://arunav.in",
+      "listedTitle": "Lead Software Engineer | Full-Stack, Platform & Applied AI",
+      "emails": [
+        "arunavmalhotra1998@gmail.com"
+      ],
+      "github": [
+        "https://github.com/arunav25"
+      ],
+      "linkedin": "https://linkedin.com/in/arunav-malhotra",
+      "twitter": "https://x.com/arunavmalhotra",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "Node.js",
+        "Express",
+        "AWS",
+        "GCP",
+        "Docker",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Tailwind",
+        "GraphQL"
+      ],
+      "experience": null,
+      "title": "Arunav Malhotra | Lead SDE Full Stack",
+      "location": "product work to platform depth",
+      "status": "ok"
+    },
+    {
+      "name": "Deepender Yadav",
+      "url": "https://deepender.edgedrop.app",
+      "listedTitle": "AI/ML Engineer | Full-Stack Developer",
+      "emails": [
+        "yadavdeepender65@gmail.com"
+      ],
+      "github": [
+        "https://github.com/Deepender25"
+      ],
+      "linkedin": "https://www.linkedin.com/in/deepender25",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Python",
+        "Spring",
+        "PostgreSQL"
+      ],
+      "experience": null,
+      "title": "Deepender Yadav | AI/ML Engineer &amp; Full-Stack Developer",
+      "location": "site",
+      "status": "ok"
+    },
+    {
+      "name": "Prabin Panta",
+      "url": "https://prabinpanta.com.np",
+      "listedTitle": "Software Engineer & Poet",
+      "status": "error",
+      "error": "HTTP 403"
     }
   ]
 }
