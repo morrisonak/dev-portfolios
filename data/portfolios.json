@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-29T23:04:03.076Z",
-    "total": 2174,
-    "successful": 1871,
+    "scrapedAt": "2026-12-30T13:39:07.098Z",
+    "total": 2177,
+    "successful": 1874,
     "failed": 303,
-    "withEmail": 958,
-    "withGithub": 1281,
-    "withStack": 1558,
-    "withLinkedin": 1165,
+    "withEmail": 960,
+    "withGithub": 1284,
+    "withStack": 1561,
+    "withLinkedin": 1167,
     "withTwitter": 511
   },
   "portfolios": [
@@ -32669,32 +32669,6 @@
       "status": "ok"
     },
     {
-      "name": "Loic Duong",
-      "url": "https://www.loicduong.dev",
-      "listedTitle": "",
-      "emails": [
-        "locdp.dev@gmail.com"
-      ],
-      "github": [
-        "https://github.com/loicduong"
-      ],
-      "linkedin": "https://www.linkedin.com/in/loicduong",
-      "twitter": null,
-      "stack": [
-        "React",
-        "Vue",
-        "Next.js",
-        "Nuxt",
-        "TypeScript",
-        "JavaScript",
-        "Figma"
-      ],
-      "experience": "5+ years",
-      "title": "Loc Duong | Freelance frontend for business websites",
-      "location": "production habits",
-      "status": "ok"
-    },
-    {
       "name": "Maame Yaa Twumasi",
       "url": "https://maameyaa.vercel.app",
       "listedTitle": "FullStack Software Engineer",
@@ -46947,6 +46921,124 @@
       "experience": null,
       "title": "Saeid Doroudi",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Bruno Aggierni",
+      "url": "https://braggio.dev",
+      "listedTitle": "Senior Frontend & OTT Engineer | Portfolio as a Website & a Smart TV App",
+      "emails": [],
+      "github": [
+        "https://github.com/Braggiouy"
+      ],
+      "linkedin": "https://www.linkedin.com/in/bruno-aggierni",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Astro",
+        "TypeScript",
+        "Python",
+        "Node.js",
+        "AWS"
+      ],
+      "experience": null,
+      "title": "Bruno Aggierni (Braggio) | Senior Frontend Engineer: Smart TV, streaming\n      and web",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Daniel Chen",
+      "url": "https://www.gaoqiangq.cn",
+      "listedTitle": "FDE / Full-Stack Developer | Flutter, iOS, AI Deployment",
+      "emails": [
+        "xinhuoyuans@qq.com",
+        "danielchen@gaoqiangq.cn"
+      ],
+      "github": [
+        "https://github.com/xinhuoyuan",
+        "https://github.com/1c7"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "TypeScript",
+        "Python",
+        "Swift",
+        "Node.js",
+        "Flutter",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "南京软件开发接单 — 星夥缘独立开发者：小程序/App/AI落地/FDE",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Loc Duong",
+      "url": "https://locdp.com",
+      "listedTitle": "Senior Software Engineer | AI Tools, Claude API, Local LLMs, Agent Skills",
+      "emails": [
+        "locdp.dev@gmail.com"
+      ],
+      "github": [
+        "https://github.com/loicduong",
+        "https://github.com/unovue",
+        "https://github.com/youzan",
+        "https://github.com/bootstrap-vue-next",
+        "https://github.com/search"
+      ],
+      "linkedin": "https://www.linkedin.com/in/locdph",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Next.js",
+        "Nuxt",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "Node.js",
+        "Express",
+        "Laravel",
+        "Docker",
+        "PostgreSQL",
+        "MySQL",
+        "Tailwind",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Loc Duong | Senior Software Engineer",
+      "location": "the Vue and Nuxt frontend to the Node",
+      "status": "ok"
+    },
+    {
+      "name": "Rishav Roy",
+      "url": "https://byrishav.online",
+      "listedTitle": "Full Stack Developer | AI & Automation",
+      "emails": [
+        "rishav2000roy@gmail.com"
+      ],
+      "github": [
+        "https://github.com/rishav00roy-web"
+      ],
+      "linkedin": "https://www.linkedin.com/in/rishav-the-roy",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Rust",
+        "PostgreSQL",
+        "Tailwind"
+      ],
+      "experience": null,
+      "title": "Rishav Roy | Websites, web apps and automation",
+      "location": "the first call to the day the owner runs it alone",
       "status": "ok"
     }
   ]
