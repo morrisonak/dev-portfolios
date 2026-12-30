@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-30T13:39:07.098Z",
-    "total": 2177,
-    "successful": 1874,
+    "scrapedAt": "2026-12-30T23:15:14.857Z",
+    "total": 2180,
+    "successful": 1877,
     "failed": 303,
-    "withEmail": 960,
-    "withGithub": 1284,
-    "withStack": 1561,
-    "withLinkedin": 1167,
+    "withEmail": 961,
+    "withGithub": 1287,
+    "withStack": 1563,
+    "withLinkedin": 1170,
     "withTwitter": 511
   },
   "portfolios": [
@@ -47039,6 +47039,68 @@
       "experience": null,
       "title": "Rishav Roy | Websites, web apps and automation",
       "location": "the first call to the day the owner runs it alone",
+      "status": "ok"
+    },
+    {
+      "name": "Ali Asgar",
+      "url": "https://www.imalibtw.in",
+      "listedTitle": "Full Stack Developer | AI Engineer",
+      "emails": [],
+      "github": [
+        "https://github.com/alilakkadghat"
+      ],
+      "linkedin": "https://www.linkedin.com/in/aliasgarlakkadghat",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "Python",
+        "PostgreSQL"
+      ],
+      "experience": null,
+      "title": "Aliasgar Lakkadghat | AI & Data Engineer",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Arhum Bashir",
+      "url": "https://arhumjb.com",
+      "listedTitle": "Senior Software Engineer / Tech Lead | Observability, Telemetry & AI",
+      "emails": [],
+      "github": [
+        "https://github.com/Arhum24"
+      ],
+      "linkedin": "https://www.linkedin.com/in/arhum-bashir-88a9b7156",
+      "twitter": null,
+      "stack": [],
+      "experience": null,
+      "title": "Arhum Bashir, Senior Software Engineer",
+      "location": "the ground up",
+      "status": "ok"
+    },
+    {
+      "name": "Thanushka",
+      "url": "https://thanushka.dev",
+      "listedTitle": "Senior Mobile & Full Stack Engineer | iOS, Android, Flutter, React Native, Node.js, Python, AWS",
+      "emails": [
+        "thaprawick@gmail.com"
+      ],
+      "github": [
+        "https://github.com/thanushkaPraveen"
+      ],
+      "linkedin": "https://www.linkedin.com/in/thanushkawickramarachchi",
+      "twitter": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "Swift",
+        "Kotlin",
+        "Flutter",
+        "React Native"
+      ],
+      "experience": null,
+      "title": "Thanushka Wickramarachchi | Senior Mobile Engineer",
+      "location": "smart home appliances to fleet telematics",
       "status": "ok"
     }
   ]
