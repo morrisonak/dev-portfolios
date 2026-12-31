@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-30T23:15:14.857Z",
-    "total": 2180,
-    "successful": 1877,
+    "scrapedAt": "2026-12-31T23:08:32.656Z",
+    "total": 2181,
+    "successful": 1878,
     "failed": 303,
     "withEmail": 961,
     "withGithub": 1287,
-    "withStack": 1563,
-    "withLinkedin": 1170,
+    "withStack": 1564,
+    "withLinkedin": 1171,
     "withTwitter": 511
   },
   "portfolios": [
@@ -47101,6 +47101,32 @@
       "experience": null,
       "title": "Thanushka Wickramarachchi | Senior Mobile Engineer",
       "location": "smart home appliances to fleet telematics",
+      "status": "ok"
+    },
+    {
+      "name": "Arshad Ali Leghari",
+      "url": "https://arshadalileghari.github.io",
+      "listedTitle": "Full-Stack Developer | SaaS, CRM Integrations and Mobile Apps",
+      "emails": [],
+      "github": [],
+      "linkedin": "https://www.linkedin.com/in/arshadalileghari",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Go",
+        "PHP",
+        "Swift",
+        "Node.js",
+        "Firebase",
+        "Flutter",
+        "React Native",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Arshad Ali Leghari | Full-Stack SaaS, CRM &amp; Mobile Developer",
+      "location": "signup to the first useful screen, reproduce the blocker and put a fix on staging",
       "status": "ok"
     }
   ]
