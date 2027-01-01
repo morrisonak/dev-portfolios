@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2026-12-31T23:08:32.656Z",
-    "total": 2181,
-    "successful": 1878,
+    "scrapedAt": "2027-01-01T14:29:07.076Z",
+    "total": 2182,
+    "successful": 1879,
     "failed": 303,
-    "withEmail": 961,
-    "withGithub": 1287,
-    "withStack": 1564,
-    "withLinkedin": 1171,
-    "withTwitter": 511
+    "withEmail": 962,
+    "withGithub": 1288,
+    "withStack": 1565,
+    "withLinkedin": 1172,
+    "withTwitter": 512
   },
   "portfolios": [
     {
@@ -47127,6 +47127,41 @@
       "experience": null,
       "title": "Arshad Ali Leghari | Full-Stack SaaS, CRM &amp; Mobile Developer",
       "location": "signup to the first useful screen, reproduce the blocker and put a fix on staging",
+      "status": "ok"
+    },
+    {
+      "name": "Touhidul Islam Rukon",
+      "url": "https://www.rukon.dev",
+      "listedTitle": "Full Stack Developer | IT Systems & Operations",
+      "emails": [
+        "tirukon015@gmail.com",
+        "jane@company.com"
+      ],
+      "github": [
+        "https://github.com/tirukon015"
+      ],
+      "linkedin": "https://www.linkedin.com/in/tirukon015",
+      "twitter": "https://x.com/myself_rukon",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "Swift",
+        "Kotlin",
+        "Node.js",
+        "Docker",
+        "PostgreSQL",
+        "MySQL",
+        "Tailwind",
+        ".NET",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Touhidul Islam Rukon | Full-Stack Developer, Cyberjaya",
+      "location": "understanding the operational problem to implementing, deploying and supporting the system in produc",
       "status": "ok"
     }
   ]
