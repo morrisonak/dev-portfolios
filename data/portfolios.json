@@ -1,13 +1,13 @@
 {
   "meta": {
-    "scrapedAt": "2027-01-01T14:29:07.076Z",
-    "total": 2182,
-    "successful": 1879,
+    "scrapedAt": "2027-01-01T23:14:30.239Z",
+    "total": 2184,
+    "successful": 1881,
     "failed": 303,
-    "withEmail": 962,
-    "withGithub": 1288,
-    "withStack": 1565,
-    "withLinkedin": 1172,
+    "withEmail": 963,
+    "withGithub": 1290,
+    "withStack": 1567,
+    "withLinkedin": 1174,
     "withTwitter": 512
   },
   "portfolios": [
@@ -47162,6 +47162,55 @@
       "experience": null,
       "title": "Touhidul Islam Rukon | Full-Stack Developer, Cyberjaya",
       "location": "understanding the operational problem to implementing, deploying and supporting the system in produc",
+      "status": "ok"
+    },
+    {
+      "name": "Frederick Garner Wibowo",
+      "url": "https://frederick-gw.vercel.app",
+      "listedTitle": "Technical Consultant & DevSecOps Engineer",
+      "emails": [],
+      "github": [
+        "https://github.com/Fred-CodeCrafts"
+      ],
+      "linkedin": "https://www.linkedin.com/in/heyfrederickgw",
+      "twitter": null,
+      "stack": [
+        "Astro",
+        "Go"
+      ],
+      "experience": null,
+      "title": "Frederick Garner Wibowo | Technical Consultant &amp; DevSecOps Engineer",
+      "location": "Jakarta, Indonesia",
+      "status": "ok"
+    },
+    {
+      "name": "Thorsten Boock",
+      "url": "https://codegy.de",
+      "listedTitle": "Freelance Software Developer | Workflow Automation, Backend & AWS",
+      "emails": [
+        "name@unternehmen.de",
+        "tboock@codegy.de"
+      ],
+      "github": [
+        "https://github.com/tboock"
+      ],
+      "linkedin": "https://www.linkedin.com/in/thorsten-boock-b67209157",
+      "twitter": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "Go",
+        "Java",
+        "PHP",
+        "Kotlin",
+        "Spring",
+        "AWS",
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "experience": null,
+      "title": "Prozessautomatisierung und KI-Beratung für KMU | CODEGY",
+      "location": null,
       "status": "ok"
     }
   ]
