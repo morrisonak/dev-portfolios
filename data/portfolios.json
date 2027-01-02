@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scrapedAt": "2027-01-01T23:14:30.239Z",
-    "total": 2184,
-    "successful": 1881,
+    "scrapedAt": "2027-01-02T12:59:26.462Z",
+    "total": 2187,
+    "successful": 1884,
     "failed": 303,
-    "withEmail": 963,
-    "withGithub": 1290,
-    "withStack": 1567,
-    "withLinkedin": 1174,
-    "withTwitter": 512
+    "withEmail": 965,
+    "withGithub": 1293,
+    "withStack": 1569,
+    "withLinkedin": 1176,
+    "withTwitter": 513
   },
   "portfolios": [
     {
@@ -47211,6 +47211,81 @@
       "experience": null,
       "title": "Prozessautomatisierung und KI-Beratung für KMU | CODEGY",
       "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Killian Herzer",
+      "url": "https://killianherzer.com/en",
+      "listedTitle": "Freelance Software Engineer | Web, Apps & 3D",
+      "emails": [
+        "ping@killianherzer.com"
+      ],
+      "github": [
+        "https://github.com/KillianHzr"
+      ],
+      "linkedin": "https://www.linkedin.com/in/killian-herzer",
+      "twitter": null,
+      "stack": [
+        "React",
+        "Vue",
+        "Next.js",
+        "Nuxt",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "PHP",
+        "Swift",
+        "Kotlin",
+        "Node.js",
+        "Docker",
+        "PostgreSQL",
+        "Tailwind",
+        "React Native",
+        "Figma",
+        "WordPress"
+      ],
+      "experience": null,
+      "title": "Freelance web and mobile developer, France | Killian Herzer",
+      "location": "their week and open them together on Sunday evening",
+      "status": "ok"
+    },
+    {
+      "name": "Lê Hoàng Triều",
+      "url": "https://lehoangtrieu.pages.dev",
+      "listedTitle": "Software Engineer",
+      "emails": [
+        "lehoangtrieu.dev@gmail.com"
+      ],
+      "github": [
+        "https://github.com/lehoangtrieu-dev"
+      ],
+      "linkedin": null,
+      "twitter": null,
+      "stack": [
+        "React",
+        "TypeScript",
+        "Python",
+        ".NET"
+      ],
+      "experience": null,
+      "title": "Lê Hoàng Triều",
+      "location": null,
+      "status": "ok"
+    },
+    {
+      "name": "Taejun Oh",
+      "url": "https://taejunoh.com",
+      "listedTitle": "Software Engineer | Mobile Apps & Developer Tools",
+      "emails": [],
+      "github": [
+        "https://github.com/taejunoh"
+      ],
+      "linkedin": "https://www.linkedin.com/in/taejunoh",
+      "twitter": "https://x.com/taejunoh_",
+      "stack": [],
+      "experience": null,
+      "title": "Taejun Oh | Software engineer",
+      "location": "the keyboard",
       "status": "ok"
     }
   ]
